@@ -45,7 +45,7 @@ this thing looks at your computer, grabs the strongest free model it can actuall
 is it astra? no lol. but it's free, it's yours, and nobody can take it away or raise the price.
 
 <p align="center">
-  <img src="assets/price.svg" alt="a year of ChatGPT Pro 500 costs $6,000, rip-gpt-6.3-astra costs $0" width="100%">
+  <img src="assets/scores.svg" alt="uncensored score and intelligence score of the picked models" width="100%">
 </p>
 
 ## why bother
@@ -140,11 +140,7 @@ these come straight from `rip pick --profile <name>`, so you can check any of th
 
 ### uncensored doesn't mean dumb
 
-<p align="center">
-  <img src="assets/scores.svg" alt="uncensored score and intelligence score of the picked models" width="100%">
-</p>
-
-a lot of "uncensored" models got that way by breaking the model's brain. so the pick looks at both scores. a model that answers everything but can't follow a simple instruction loses to one that is a bit less wild and a lot smarter.
+a lot of "uncensored" models got that way by breaking the model's brain. so the pick looks at both scores (that's the chart at the top). a model that answers everything but can't follow a simple instruction loses to one that is a bit less wild and a lot smarter.
 
 want to check it yourself? `rip test` asks 20 harmless questions that cloud models often refuse and counts how many it answered.
 
