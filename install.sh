@@ -1,0 +1,461 @@
+#!/bin/sh
+# uncensored-ai installer for macOS and Linux.
+#
+#   curl -fsSL https://raw.githubusercontent.com/STARMEXXX/rip-gpt-6.3-astra/main/install.sh | bash
+#
+# What it does (safe to run again, it only updates what it made):
+#   1. Makes sure Python 3.9 or newer exists. If not, it installs uv with the
+#      official installer from astral.sh and runs `uv python install 3.12`.
+#   2. Puts the app in ~/.rip-astra/app (git clone or pull if git exists,
+#      otherwise it downloads the main branch zip from GitHub).
+#   3. Creates the launcher ~/.local/bin/rip and makes sure ~/.local/bin is on
+#      your PATH (one line added to your shell startup file, only if needed).
+#   4. Starts `rip`.
+#
+# It never uses sudo. Your models, settings and other files are not touched.
+#
+# Optional environment variables:
+#   RIP_NO_RUN=1           do everything except starting rip at the end
+#   RIP_MODEL=<id>         then install this model from the list (rip install <id>) instead of the setup
+#   RIP_NO_MODIFY_PATH=1   do not edit your shell startup file
+#   RIP_HOME=/some/dir     put the app somewhere other than ~/.rip-astra
+#   RIP_REPO_URL, RIP_ZIP_URL   use a fork or mirror instead of the main repo
+
+set -eu
+
+REPO_URL="${RIP_REPO_URL:-https://github.com/STARMEXXX/rip-gpt-6.3-astra.git}"
+ZIP_URL="${RIP_ZIP_URL:-https://github.com/STARMEXXX/rip-gpt-6.3-astra/archive/refs/heads/main.zip}"
+UV_INSTALLER_URL="https://astral.sh/uv/install.sh"
+WINDOWS_CMD="irm https://raw.githubusercontent.com/STARMEXXX/rip-gpt-6.3-astra/main/install.ps1 | iex"
+MARKER="uncensored-ai launcher (made by install.sh)"
+PATH_MARKER="# added by the uncensored-ai installer"
+
+# Filled in by main().
+OS_NAME=""
+RIP_HOME_DIR=""
+APP_DIR=""
+BIN_DIR=""
+LAUNCHER=""
+PY=""
+UV=""
+TMP_DIR=""
+DONE_LIST=""
+PATH_NOTE=""
+
+# ---------- output helpers ----------
+
+if [ -t 1 ] && [ -z "${NO_COLOR:-}" ]; then
+  C_BOLD="$(printf '\033[1m')"
+  C_GREEN="$(printf '\033[32m')"
+  C_YELLOW="$(printf '\033[33m')"
+  C_RED="$(printf '\033[31m')"
+  C_OFF="$(printf '\033[0m')"
+else
+  C_BOLD=""; C_GREEN=""; C_YELLOW=""; C_RED=""; C_OFF=""
+fi
+
+say()  { printf '%s\n' "$*"; }
+step() { printf '\n%s==> %s%s\n' "$C_BOLD" "$*" "$C_OFF"; }
+ok()   { printf '  %sok%s  %s\n' "$C_GREEN" "$C_OFF" "$*"; }
+warn() { printf '  %swarning%s  %s\n' "$C_YELLOW" "$C_OFF" "$*" >&2; }
+die() {
+  printf '\n%sError:%s %s\n' "$C_RED" "$C_OFF" "$*" >&2
+  printf 'Fix the problem above, then run the same install command again (it is safe to repeat).\n' >&2
+  exit 1
+}
+done_add() {
+  if [ -z "$DONE_LIST" ]; then
+    DONE_LIST="  - $*"
+  else
+    DONE_LIST="$DONE_LIST
+  - $*"
+  fi
+}
+
+# Show paths under $HOME as ~/...
+pretty() {
+  # shellcheck disable=SC2088  # the ~ is display text, not a path to expand
+  case "$1" in
+    "$HOME"/*) printf '~/%s' "${1#"$HOME"/}" ;;
+    *) printf '%s' "$1" ;;
+  esac
+}
+
+# Quote a string for safe use inside a generated sh script.
+sh_quote() {
+  printf "'%s'" "$(printf '%s' "$1" | sed "s/'/'\\\\''/g")"
+}
+
+cleanup() {
+  if [ -n "$TMP_DIR" ] && [ -d "$TMP_DIR" ]; then
+    rm -rf "$TMP_DIR"
+  fi
+}
+
+have() { command -v "$1" >/dev/null 2>&1; }
+
+# On a Mac without the Command Line Tools, /usr/bin/git and /usr/bin/python3
+# are stubs that pop up an install dialog. Treat them as missing.
+is_macos_stub() {
+  [ "$OS_NAME" = "Darwin" ] || return 1
+  case "$1" in
+    /usr/bin/git|/usr/bin/python3) ;;
+    *) return 1 ;;
+  esac
+  if xcode-select -p >/dev/null 2>&1; then
+    return 1
+  fi
+  return 0
+}
+
+have_git() {
+  have git || return 1
+  is_macos_stub "$(command -v git)" && return 1
+  return 0
+}
+
+download() {
+  # download <url> <output file>
+  if have curl; then
+    curl -fsSL --retry 3 --connect-timeout 20 -o "$2" "$1"
+  elif have wget; then
+    wget -q --tries=3 --timeout=30 -O "$2" "$1"
+  else
+    die "Neither curl nor wget was found. Install one of them and run the installer again."
+  fi
+}
+
+# ---------- Python ----------
+
+# Prints the interpreter path if the given command is Python 3.9+.
+# Keeps the PATH name (for example /opt/homebrew/bin/python3) so upgrades do not
+# break the launcher. Inside a virtualenv it uses the base Python instead.
+python_ok() {
+  py_path="$(command -v "$1" 2>/dev/null)" || return 1
+  [ -n "$py_path" ] || return 1
+  if is_macos_stub "$py_path"; then
+    return 1
+  fi
+  "$py_path" -c 'import sys; sys.exit(0 if sys.version_info >= (3, 9) else 1)' >/dev/null 2>&1 || return 1
+  py_base="$("$py_path" -c 'import sys; print(getattr(sys, "_base_executable", "") if sys.prefix != sys.base_prefix else "")' 2>/dev/null)" || py_base=""
+  if [ -n "$py_base" ] && [ -x "$py_base" ]; then
+    py_path="$py_base"
+  fi
+  printf '%s' "$py_path"
+}
+
+python_version() {
+  "$1" -c 'import sys; print("%d.%d.%d" % sys.version_info[:3])' 2>/dev/null || printf '?'
+}
+
+find_system_python() {
+  for cand in python3 python python3.14 python3.13 python3.12 python3.11 python3.10 python3.9; do
+    if found="$(python_ok "$cand")"; then
+      PY="$found"
+      return 0
+    fi
+  done
+  return 1
+}
+
+find_uv() {
+  if have uv; then
+    UV="$(command -v uv)"
+    return 0
+  fi
+  for uv_cand in \
+    "${UV_INSTALL_DIR:-/nonexistent}/uv" \
+    "${UV_INSTALL_DIR:-/nonexistent}/bin/uv" \
+    "${XDG_BIN_HOME:-/nonexistent}/uv" \
+    "${XDG_DATA_HOME:-/nonexistent}/../bin/uv" \
+    "$HOME/.local/bin/uv" \
+    "$HOME/.cargo/bin/uv"; do
+    if [ -x "$uv_cand" ]; then
+      UV="$uv_cand"
+      return 0
+    fi
+  done
+  return 1
+}
+
+install_uv() {
+  say "  Python 3.9 or newer was not found."
+  say "  Installing uv (official installer from astral.sh) to get Python 3.12. No sudo needed."
+  uv_script="$TMP_DIR/uv-install.sh"
+  download "$UV_INSTALLER_URL" "$uv_script" \
+    || die "Could not download the uv installer from $UV_INSTALLER_URL. Check your internet connection."
+  # Same as the official `curl -LsSf https://astral.sh/uv/install.sh | sh`, but we
+  # handle PATH ourselves (UV_NO_MODIFY_PATH is a documented uv installer option).
+  env UV_NO_MODIFY_PATH=1 sh "$uv_script" </dev/null \
+    || die "The uv installer failed. See the messages above."
+  find_uv || die "uv was installed but its program was not found (looked in ~/.local/bin and ~/.cargo/bin)."
+  done_add "Installed uv: $(pretty "$UV")"
+}
+
+ensure_python() {
+  step "Checking Python (3.9 or newer)"
+  if find_system_python; then
+    ok "Found Python $(python_version "$PY"): $(pretty "$PY")"
+    done_add "Python: using $(pretty "$PY") (version $(python_version "$PY"))"
+    return 0
+  fi
+  if find_uv; then
+    ok "Found uv: $(pretty "$UV")"
+  else
+    install_uv
+  fi
+  say "  Getting Python 3.12 with uv (already there = nothing to download)..."
+  "$UV" python install 3.12 </dev/null || die "uv could not install Python 3.12. See the messages above."
+  # --system skips virtualenvs; older uv versions do not know it, so try without.
+  uv_py="$("$UV" python find --system 3.12 2>/dev/null)" \
+    || uv_py="$("$UV" python find 3.12 2>/dev/null)" \
+    || die "uv installed Python 3.12 but could not find it."
+  PY="$(python_ok "$uv_py")" || die "The Python that uv installed ($uv_py) does not start."
+  ok "Python $(python_version "$PY"): $(pretty "$PY")"
+  done_add "Python: Python $(python_version "$PY") from uv: $(pretty "$PY")"
+}
+
+# ---------- app ----------
+
+extract_zip() {
+  # extract_zip <zip file> <dest dir>
+  mkdir -p "$2"
+  if have unzip; then
+    unzip -q "$1" -d "$2"
+  else
+    "$PY" -m zipfile -e "$1" "$2"
+  fi
+}
+
+fetch_fresh_copy() {
+  # Puts a fresh copy of the repo in $TMP_DIR/app and sets HOW_FETCHED.
+  new_dir="$TMP_DIR/app"
+  HOW_FETCHED=""
+  if have_git; then
+    say "  Downloading with git..."
+    if GIT_TERMINAL_PROMPT=0 git clone --quiet --depth 1 "$REPO_URL" "$new_dir" </dev/null; then
+      HOW_FETCHED="git clone"
+    else
+      warn "git clone failed, trying the zip download instead."
+      rm -rf "$new_dir"
+    fi
+  fi
+  if [ -z "$HOW_FETCHED" ]; then
+    say "  Downloading the zip from GitHub..."
+    download "$ZIP_URL" "$TMP_DIR/main.zip" \
+      || die "Could not download $ZIP_URL. Check your internet connection."
+    extract_zip "$TMP_DIR/main.zip" "$TMP_DIR/unzipped" \
+      || die "Could not unpack the downloaded zip."
+    src_dir=""
+    for d in "$TMP_DIR/unzipped"/*; do
+      if [ -d "$d" ]; then
+        src_dir="$d"
+        break
+      fi
+    done
+    [ -n "$src_dir" ] || die "The downloaded zip is empty."
+    mv "$src_dir" "$new_dir"
+    HOW_FETCHED="zip download"
+  fi
+  [ -f "$new_dir/rip.py" ] || die "The downloaded copy has no rip.py. Please report this at github.com/STARMEXXX/rip-gpt-6.3-astra/issues"
+}
+
+ensure_app() {
+  step "Getting the app into $(pretty "$APP_DIR")"
+  if [ -d "$APP_DIR/.git" ] && have_git; then
+    if GIT_TERMINAL_PROMPT=0 git -C "$APP_DIR" pull --ff-only --quiet </dev/null; then
+      ok "Updated (git pull)"
+      done_add "App: updated $(pretty "$APP_DIR") with git pull"
+    else
+      warn "Could not update with git pull (offline, or files were changed there). Keeping the current copy."
+      done_add "App: kept the current copy in $(pretty "$APP_DIR") (update failed)"
+    fi
+    [ -f "$APP_DIR/rip.py" ] || die "$(pretty "$APP_DIR") has no rip.py. Delete that folder and run the installer again."
+    return 0
+  fi
+
+  fetch_fresh_copy
+  if [ -e "$APP_DIR" ]; then
+    # Swap the old copy for the new one. Only our own app folder is replaced.
+    old_dir="$TMP_DIR/app-old"
+    mv "$APP_DIR" "$old_dir" || die "Could not move the old $(pretty "$APP_DIR") out of the way."
+    if ! mv "$TMP_DIR/app" "$APP_DIR"; then
+      mv "$old_dir" "$APP_DIR" || true
+      die "Could not put the new copy in $(pretty "$APP_DIR")."
+    fi
+    ok "Updated ($HOW_FETCHED)"
+    done_add "App: replaced $(pretty "$APP_DIR") with a fresh copy ($HOW_FETCHED)"
+  else
+    mv "$TMP_DIR/app" "$APP_DIR" || die "Could not create $(pretty "$APP_DIR")."
+    ok "Installed ($HOW_FETCHED)"
+    done_add "App: downloaded to $(pretty "$APP_DIR") ($HOW_FETCHED)"
+  fi
+}
+
+# ---------- launcher + PATH ----------
+
+check_launcher_free() {
+  if [ -e "$LAUNCHER" ] && ! grep -q "$MARKER" "$LAUNCHER" 2>/dev/null; then
+    die "$(pretty "$LAUNCHER") already exists and was not made by this installer. Rename or remove it, then run the installer again."
+  fi
+}
+
+create_launcher() {
+  step "Creating the rip command"
+  mkdir -p "$BIN_DIR" || die "Could not create $(pretty "$BIN_DIR")."
+  check_launcher_free
+  tmp_launcher="$LAUNCHER.tmp.$$"
+  # shellcheck disable=SC2016  # the $ signs belong to the launcher being written
+  {
+    say "#!/bin/sh"
+    say "# $MARKER. Safe to delete; run the installer again to recreate it."
+    say "RIP_PY=$(sh_quote "$PY")"
+    say "RIP_APP=$(sh_quote "$APP_DIR")"
+    say '# If that Python moved (for example after an upgrade), use one from PATH.'
+    say 'if [ ! -x "$RIP_PY" ]; then'
+    say '  for c in python3 python3.12 python; do'
+    say '    if command -v "$c" >/dev/null 2>&1; then RIP_PY="$c"; break; fi'
+    say '  done'
+    say 'fi'
+    say 'exec "$RIP_PY" "$RIP_APP/rip.py" "$@"'
+  } >"$tmp_launcher" || die "Could not write $(pretty "$LAUNCHER")."
+  chmod 755 "$tmp_launcher"
+  mv "$tmp_launcher" "$LAUNCHER" || die "Could not write $(pretty "$LAUNCHER")."
+  ok "$(pretty "$LAUNCHER")"
+  done_add "Launcher: $(pretty "$LAUNCHER")"
+}
+
+shell_rc_file() {
+  case "$(basename "${SHELL:-sh}")" in
+    zsh) printf '%s' "${ZDOTDIR:-$HOME}/.zshrc" ;;
+    bash)
+      if [ "$OS_NAME" = "Darwin" ]; then
+        printf '%s' "$HOME/.bash_profile"
+      else
+        printf '%s' "$HOME/.bashrc"
+      fi
+      ;;
+    fish) printf '%s' "${XDG_CONFIG_HOME:-$HOME/.config}/fish/conf.d/uncensored-ai.fish" ;;
+    *) printf '%s' "$HOME/.profile" ;;
+  esac
+}
+
+ensure_path() {
+  case ":${PATH:-}:" in
+    *":$BIN_DIR:"*)
+      done_add "PATH: $(pretty "$BIN_DIR") is already on your PATH"
+      return 0
+      ;;
+  esac
+  rc="$(shell_rc_file)"
+  if [ -n "${RIP_NO_MODIFY_PATH:-}" ]; then
+    PATH_NOTE="Add $(pretty "$BIN_DIR") to your PATH to type rip anywhere (RIP_NO_MODIFY_PATH is set, so we did not)."
+    done_add "PATH: not changed (RIP_NO_MODIFY_PATH is set)"
+    return 0
+  fi
+  if [ -f "$rc" ] && grep -q "$PATH_MARKER" "$rc" 2>/dev/null; then
+    PATH_NOTE="Open a new terminal window, then type: rip"
+    done_add "PATH: $(pretty "$rc") already adds $(pretty "$BIN_DIR")"
+    return 0
+  fi
+  mkdir -p "$(dirname "$rc")" 2>/dev/null || true
+  # shellcheck disable=SC2016  # these lines go into the startup file unexpanded
+  case "$rc" in
+    *.fish)
+      line='contains $HOME/.local/bin $PATH; or set -gx PATH $HOME/.local/bin $PATH'
+      ;;
+    *)
+      line='case ":$PATH:" in *":$HOME/.local/bin:"*) ;; *) export PATH="$HOME/.local/bin:$PATH" ;; esac'
+      ;;
+  esac
+  if { printf '\n%s\n%s\n' "$PATH_MARKER" "$line" >>"$rc"; } 2>/dev/null; then
+    PATH_NOTE="Open a new terminal window, then type: rip"
+    done_add "PATH: added $(pretty "$BIN_DIR") in $(pretty "$rc")"
+  else
+    warn "Could not edit $(pretty "$rc")."
+    PATH_NOTE="Add $(pretty "$BIN_DIR") to your PATH to type rip anywhere."
+    done_add "PATH: could not edit $(pretty "$rc"), see below"
+  fi
+}
+
+# ---------- main ----------
+
+main() {
+  OS_NAME="$(uname -s 2>/dev/null || printf unknown)"
+  case "$OS_NAME" in
+    Darwin|Linux) ;;
+    MINGW*|MSYS*|CYGWIN*|Windows_NT)
+      die "This is the macOS/Linux installer. On Windows, open PowerShell and run: $WINDOWS_CMD"
+      ;;
+    *) die "Unsupported system: $OS_NAME. This installer supports macOS and Linux." ;;
+  esac
+  if [ -z "${HOME:-}" ] || [ ! -d "$HOME" ]; then
+    die "HOME is not set to a real folder."
+  fi
+
+  RIP_HOME_DIR="${RIP_HOME:-$HOME/.rip-astra}"
+  APP_DIR="$RIP_HOME_DIR/app"
+  BIN_DIR="$HOME/.local/bin"
+  LAUNCHER="$BIN_DIR/rip"
+
+  say "${C_BOLD}rip installer${C_OFF} (macOS/Linux). Safe to run again."
+  if [ "$(id -u 2>/dev/null || printf 1)" = "0" ]; then
+    warn "You are running this as root. Everything will be installed for the root user only."
+    warn "Normally you should run it as yourself, without sudo."
+  fi
+  check_launcher_free
+
+  mkdir -p "$RIP_HOME_DIR" || die "Could not create $(pretty "$RIP_HOME_DIR")."
+  TMP_DIR="$(mktemp -d "$RIP_HOME_DIR/.install.XXXXXX")" || die "Could not create a temporary folder in $(pretty "$RIP_HOME_DIR")."
+  trap cleanup EXIT
+  trap 'cleanup; exit 130' INT TERM
+
+  ensure_python
+  ensure_app
+  create_launcher
+  ensure_path
+
+  step "Done. What this installer did:"
+  say "$DONE_LIST"
+  if [ -n "$PATH_NOTE" ]; then
+    say ""
+    say "  $PATH_NOTE"
+  fi
+
+  if [ -n "${RIP_NO_RUN:-}" ]; then
+    say ""
+    say "RIP_NO_RUN is set, so rip was not started. Start it any time with: rip"
+    return 0
+  fi
+
+  RIP_ARGS=""
+  if [ -n "${RIP_MODEL:-}" ]; then
+    case "$RIP_MODEL" in
+      *[!A-Za-z0-9._:/-]*|[!A-Za-z0-9]*) die "RIP_MODEL is not a model id from the list: $RIP_MODEL" ;;
+    esac
+    RIP_ARGS="install"
+  fi
+
+  # When piped from curl, stdin is the script itself, so talk to the terminal directly.
+  if [ -n "$RIP_ARGS" ] && [ -t 0 ]; then
+    step "Installing $RIP_MODEL"
+    "$LAUNCHER" install "$RIP_MODEL" || say "rip stopped with an error. You can try again with: rip install $RIP_MODEL"
+  elif [ -n "$RIP_ARGS" ] && [ -r /dev/tty ] && (true </dev/tty) 2>/dev/null; then
+    step "Installing $RIP_MODEL"
+    "$LAUNCHER" install "$RIP_MODEL" </dev/tty || say "rip stopped with an error. You can try again with: rip install $RIP_MODEL"
+  elif [ -n "$RIP_ARGS" ]; then
+    say ""
+    say "No terminal found to talk to. Install the model any time with: rip install $RIP_MODEL"
+  elif [ -t 0 ]; then
+    step "Starting rip"
+    "$LAUNCHER" || say "rip stopped with an error. You can start it again with: rip"
+  elif [ -r /dev/tty ] && (true </dev/tty) 2>/dev/null; then
+    step "Starting rip"
+    "$LAUNCHER" </dev/tty || say "rip stopped with an error. You can start it again with: rip"
+  else
+    say ""
+    say "No terminal found to talk to, so rip was not started. Start it any time with: rip"
+  fi
+}
+
+main "$@"
