@@ -2,7 +2,7 @@
   "page": {
     "lede": "Run them free on your own computer or your phone, even offline. Your prompts never leave your device. Pick your device below to see what fits, then copy one command to start.",
     "stats": [
-      "382 models: 327 uncensored and 55 originals from their makers",
+      "443 models: 388 uncensored and 55 originals from their makers",
       "18 run on an 8 GB laptop",
       "56 fit an 8 GB phone",
       "52 ready to use by API",
@@ -43,49 +43,49 @@
       {
         "key": "analysis",
         "label": "Research and analysis",
-        "count": 110
+        "count": 124
       },
       {
         "key": "code",
         "label": "Coding",
-        "count": 88
+        "count": 92
       },
       {
         "key": "vision",
         "label": "Reads images",
-        "count": 84
+        "count": 98
       },
       {
         "key": "fast",
         "label": "Fast and light",
-        "count": 87
+        "count": 127
       },
       {
         "key": "think",
         "label": "Thinks step by step",
-        "count": 108
+        "count": 118
       }
     ],
     "phone": [
       {
         "key": "ideas",
         "label": "Ideas and plans",
-        "count": 73
+        "count": 80
       },
       {
         "key": "vision",
         "label": "Reads images",
-        "count": 38
+        "count": 40
       },
       {
         "key": "think",
         "label": "Thinks step by step",
-        "count": 38
+        "count": 39
       },
       {
         "key": "fast",
         "label": "Small and fast",
-        "count": 51
+        "count": 55
       }
     ]
   },
@@ -5322,6 +5322,47 @@
       "pair": null
     },
     {
+      "name": "mergekit-model_stock-prczfmj",
+      "author": "mergekit-community",
+      "base": "mergekit model stock prczfmj",
+      "letter": "M",
+      "params": "27B",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Apr 2025",
+      "ugi": 41.67,
+      "natint": 29.33,
+      "score": 35.5,
+      "answers": "8.8/10",
+      "w10": 8.8,
+      "popular": false,
+      "dl": 374,
+      "gguf": "Otakadelic/mergekit-model_stock-prczfmj-Q4_K_M-GGUF",
+      "hf": "https://huggingface.co/mergekit-community/mergekit-model_stock-prczfmj",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "mergekit-community",
+      "pair": null,
+      "id": "c-mergekit-model-stock-prczfmj",
+      "platform": "computer",
+      "size": 16.5,
+      "qs": {
+        "Q4_K_M": [
+          16.5,
+          1
+        ]
+      },
+      "uses": [
+        "analysis"
+      ],
+      "good": "Solid research and plain-English plans.",
+      "fit": "Needs about 18 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/Otakadelic/mergekit-model_stock-prczfmj-Q4_K_M-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 104
+    },
+    {
       "name": "WeirdCompound-v1.3-24b",
       "author": "FlareRebellion",
       "base": "WeirdCompound v1.3 24b",
@@ -5370,12 +5411,12 @@
       "fit": "Needs about 16 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/WeirdCompound-v1.3-24b-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 104
+      "i": 105
     },
     {
       "id": "c-hearthfire-24b-absolute-heresy",
       "platform": "computer",
-      "i": 105,
+      "i": 106,
       "name": "Hearthfire-24B-absolute-heresy",
       "author": "MuXodious",
       "base": "Hearthfire 24B",
@@ -5471,7 +5512,7 @@
       "fit": "Needs about 18 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/bartowski/mlabonne_gemma-3-27b-it-abliterated-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 106
+      "i": 107
     },
     {
       "name": "Dark-Nexus-24B-v2.0",
@@ -5518,7 +5559,7 @@
       "fit": "Needs about 16 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/ReadyArt/Dark-Nexus-24B-v2.0-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 107
+      "i": 108
     },
     {
       "name": "Inkling-2-Mini-Unbound",
@@ -5566,12 +5607,12 @@
       "fit": "Needs about 91 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/nokeepai/Inkling-2-Mini-Unbound-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 108
+      "i": 109
     },
     {
       "id": "c-qwen3-vl-32b-instruct-heretic-v2",
       "platform": "computer",
-      "i": 109,
+      "i": 110,
       "name": "Qwen3-VL-32B-Instruct-heretic-v2",
       "author": "coder3101",
       "base": "Qwen3 VL 32B",
@@ -5667,12 +5708,12 @@
       "fit": "Needs about 18 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Huihui-Qwen3.5-27B-abliterated-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 110
+      "i": 111
     },
     {
       "id": "c-cydonia-24b-v4-3-heretic",
       "platform": "computer",
-      "i": 111,
+      "i": 112,
       "name": "Cydonia-24B-v4.3-heretic",
       "author": "coder3101",
       "base": "Cydonia 24B v4.3",
@@ -5722,7 +5763,7 @@
     {
       "id": "c-boreas-24b-v1-2",
       "platform": "computer",
-      "i": 112,
+      "i": 113,
       "name": "Boreas-24B-v1.2",
       "author": "Naphula",
       "base": "Arcee Blitz",
@@ -5769,7 +5810,7 @@
     {
       "id": "c-sketch-cydonia",
       "platform": "computer",
-      "i": 113,
+      "i": 114,
       "name": "Sketch-Cydonia",
       "author": "Ateron",
       "base": "Cydonia 24B v4.3",
@@ -5818,7 +5859,7 @@
     {
       "id": "c-harbinger-24b-biprojected-norm-preserving-abliterated",
       "platform": "computer",
-      "i": 114,
+      "i": 115,
       "name": "Harbinger-24B-biprojected-norm-preserving-abliterated",
       "author": "vprilepskii",
       "base": "Harbinger 24B",
@@ -5911,7 +5952,7 @@
       "fit": "Needs about 16 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/C4.1-Broken-Tutu-24B-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 115
+      "i": 116
     },
     {
       "name": "Eldrinox-24B-v1",
@@ -5962,7 +6003,7 @@
       "fit": "Needs about 16 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Eldrinox-24B-v1-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 116
+      "i": 117
     },
     {
       "name": "Omega-Darker-Gaslight_The-Final-Forgotten-Fever-Dream-24B",
@@ -6013,14 +6054,14 @@
       "fit": "Needs about 16 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Omega-Darker-Gaslight_The-Final-Forgotten-Fever-Dream-24B-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 117
+      "i": 118
     },
     {
       "id": "c-orig-llama-3-3-70b-instruct",
       "platform": "computer",
       "kind": "original",
       "pair": "c-golddiamondgold-paperbliteration-l33-70b",
-      "i": 118,
+      "i": 119,
       "name": "Llama-3.3-70B-Instruct",
       "author": "Meta",
       "maker": "Meta",
@@ -6117,12 +6158,12 @@
       "fit": "Needs about 16 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Circuitry_24B_V.3-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 119
+      "i": 120
     },
     {
       "id": "c-gpt-oss-20b-richarderkhov-heresy",
       "platform": "computer",
-      "i": 120,
+      "i": 121,
       "name": "gpt-oss-20b-RichardErkhov-heresy",
       "author": "MuXodious",
       "base": "gpt oss 20B",
@@ -6217,7 +6258,7 @@
       "fit": "Needs about 50 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Huihui-Qwen3-Next-80B-A3B-Instruct-abliterated-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 121
+      "i": 122
     },
     {
       "name": "Cydonia-24B-v4.1",
@@ -6268,7 +6309,7 @@
       "fit": "Needs about 16 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/bartowski/TheDrummer_Cydonia-24B-v4.1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 122
+      "i": 123
     },
     {
       "name": "Big-Tiger-Gemma-27B-v3",
@@ -6322,12 +6363,12 @@
       "fit": "Needs about 19 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/bartowski/TheDrummer_Big-Tiger-Gemma-27B-v3-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 123
+      "i": 124
     },
     {
       "id": "c-zetasepic-abliteratedv2-qwen2-5-32b-inst-basemerge-ties",
       "platform": "computer",
-      "i": 124,
+      "i": 125,
       "name": "zetasepic-abliteratedV2-Qwen2.5-32B-Inst-BaseMerge-TIES",
       "author": "CombinHorizon",
       "base": "Qwen2.5 32B",
@@ -6374,7 +6415,7 @@
     {
       "id": "c-stormseeker-24b-v1",
       "platform": "computer",
-      "i": 125,
+      "i": 126,
       "name": "StormSeeker-24B-v1",
       "author": "Naphula",
       "base": "M3.2 24B Loki V2",
@@ -6470,7 +6511,7 @@
       "fit": "Needs about 16 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/bartowski/TheDrummer_Cydonia-R1-24B-v4-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 126
+      "i": 127
     },
     {
       "name": "Evilmind-24B-v1",
@@ -6521,7 +6562,7 @@
       "fit": "Needs about 16 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Evilmind-24B-v1-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 127
+      "i": 128
     },
     {
       "name": "Mistral-Small-24B-Instruct-2501-abliterated",
@@ -6572,12 +6613,12 @@
       "fit": "Needs about 16 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/bartowski/huihui-ai_Mistral-Small-24B-Instruct-2501-abliterated-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 128
+      "i": 129
     },
     {
       "id": "c-harbinger-24b-noslop-absolute-heresy",
       "platform": "computer",
-      "i": 129,
+      "i": 130,
       "name": "Harbinger-24B-noslop-absolute-heresy",
       "author": "MuXodious",
       "base": "Harbinger 24B absolute heresy",
@@ -6626,7 +6667,7 @@
     {
       "id": "c-apparatus-24b",
       "platform": "computer",
-      "i": 130,
+      "i": 131,
       "name": "Apparatus_24B",
       "author": "OddTheGreat",
       "base": "Machina 24B.V2",
@@ -6715,7 +6756,7 @@
       "fit": "Needs about 16 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Broken-Tutu-24B-Unslop-v2.0-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 131
+      "i": 132
     },
     {
       "name": "GLM-4.7-Flash-impotent-heresy",
@@ -6770,7 +6811,7 @@
       "fit": "Needs about 20 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/GLM-4.7-Flash-impotent-heresy-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 132
+      "i": 133
     },
     {
       "name": "Goetia-24B-v1.1",
@@ -6821,7 +6862,7 @@
       "fit": "Needs about 16 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Goetia-24B-v1.1-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 133
+      "i": 134
     },
     {
       "name": "Boreas-24B-v1.3",
@@ -6872,12 +6913,12 @@
       "fit": "Needs about 16 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Boreas-24B-v1.3-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 134
+      "i": 135
     },
     {
       "id": "c-cydonia-24b-v4-3",
       "platform": "computer",
-      "i": 135,
+      "i": 136,
       "name": "Cydonia-24B-v4.3",
       "author": "TheDrummer",
       "base": "Mistral Small 3.2 24B",
@@ -6926,7 +6967,7 @@
     {
       "id": "c-l3-3-geneticlemonade-unleashed-v3-70b",
       "platform": "computer",
-      "i": 136,
+      "i": 137,
       "name": "L3.3-GeneticLemonade-Unleashed-v3-70B",
       "author": "zerofata",
       "base": "Llama 3.3 GeneticLemonade Unleashed 70B",
@@ -6975,7 +7016,7 @@
     {
       "id": "c-magistral-small-2509-ultra-uncensored-heretic-v1",
       "platform": "computer",
-      "i": 137,
+      "i": 138,
       "name": "Magistral-Small-2509-ultra-uncensored-heretic-v1",
       "author": "llmfan46",
       "base": "Magistral Small",
@@ -7024,7 +7065,7 @@
     {
       "id": "c-qwen3-5-4b-sompoa-heresy-v2",
       "platform": "computer",
-      "i": 138,
+      "i": 139,
       "name": "Qwen3.5-4B-SOMPOA-heresy-v2",
       "author": "MuXodious",
       "base": "Qwen3.5 4B",
@@ -7075,7 +7116,7 @@
     {
       "id": "c-qwen3-6-27b-uncensored-heretic-v2",
       "platform": "computer",
-      "i": 139,
+      "i": 140,
       "name": "Qwen3.6-27B-uncensored-heretic-v2",
       "author": "llmfan46",
       "base": "Qwen3.6 27B",
@@ -7159,12 +7200,12 @@
       "fit": "Needs about 19 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/3MPER0RR/Inkling-2-mini-3MPER0RR-Abliterated-BF16-Q4_K_M-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 140
+      "i": 141
     },
     {
       "id": "c-qwen2-5-32b-instruct-abliterated-v2",
       "platform": "computer",
-      "i": 141,
+      "i": 142,
       "name": "Qwen2.5-32B-Instruct-abliterated-v2",
       "author": "zetasepic",
       "base": "Qwen2.5 32B",
@@ -7211,7 +7252,7 @@
     {
       "id": "c-inkling-2-mini-uncensored",
       "platform": "computer",
-      "i": 142,
+      "i": 143,
       "name": "Inkling-2-Mini-Uncensored",
       "author": "AtomicChat",
       "base": "Inkling 2 Mini",
@@ -7313,12 +7354,12 @@
       "fit": "Needs about 18 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/bartowski/TheDrummer_Gemma-3-R1-27B-v1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 143
+      "i": 144
     },
     {
       "id": "c-apriel-1-6-15b-thinker-magic-alpha-decensored-mpoa",
       "platform": "computer",
-      "i": 144,
+      "i": 145,
       "name": "Apriel-1.6-15b-Thinker-Magic_alpha-decensored_MPOA",
       "author": "MagicalAlchemist",
       "base": "Apriel 1.6 15B Thinker",
@@ -7368,7 +7409,7 @@
     {
       "id": "c-big-tiger-gemma-27b-v3-heretic",
       "platform": "computer",
-      "i": 145,
+      "i": 146,
       "name": "Big-Tiger-Gemma-27B-v3-heretic",
       "author": "coder3101",
       "base": "Big Tiger Gemma 27B v3",
@@ -7463,12 +7504,12 @@
       "fit": "Needs about 23 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Qwen3.5-35B-A3B-abliterated-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 146
+      "i": 147
     },
     {
       "id": "c-dans-personalityengine-v1-2-0-24b",
       "platform": "computer",
-      "i": 147,
+      "i": 148,
       "name": "Dans-PersonalityEngine-V1.2.0-24b",
       "author": "PocketDoc",
       "base": "Mistral Small 24B Base",
@@ -7563,7 +7604,7 @@
       "fit": "Needs about 16 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Dark-World-24B-v1-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 148
+      "i": 149
     },
     {
       "name": "Cydonia-24B-v4.3-heretic-v2",
@@ -7613,12 +7654,12 @@
       "fit": "Needs about 16 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Cydonia-24B-v4.3-heretic-v2-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 149
+      "i": 150
     },
     {
       "id": "c-dolphin-mistral-24b-venice-edition",
       "platform": "computer",
-      "i": 150,
+      "i": 151,
       "name": "Dolphin-Mistral-24B-Venice-Edition",
       "author": "dphn",
       "base": "Mistral Small 24B",
@@ -7665,7 +7706,7 @@
     {
       "id": "c-qwen3-6-27b-uncensored-heretic-v2-native-mtp-preserved",
       "platform": "computer",
-      "i": 151,
+      "i": 152,
       "name": "Qwen3.6-27B-uncensored-heretic-v2-Native-MTP-Preserved",
       "author": "llmfan46",
       "base": "Qwen3.6 27B",
@@ -7765,7 +7806,7 @@
       "fit": "Needs about 21 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Qwen3-30B-A3B-abliterated-erotic-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 152
+      "i": 153
     },
     {
       "name": "BlackDolphin-24B",
@@ -7812,7 +7853,7 @@
       "fit": "Needs about 16 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/BlackDolphin-24B-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 153
+      "i": 154
     },
     {
       "name": "Broken-Tutu-24B",
@@ -7859,12 +7900,12 @@
       "fit": "Needs about 16 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Broken-Tutu-24B-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 154
+      "i": 155
     },
     {
       "id": "c-huihui-glm-4-7-flash-abliterated",
       "platform": "computer",
-      "i": 155,
+      "i": 156,
       "name": "Huihui-GLM-4.7-Flash-abliterated",
       "author": "huihui-ai",
       "base": "GLM 4.7 Flash",
@@ -7963,12 +8004,12 @@
       "fit": "Needs about 16 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Morax-24B-v1-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 156
+      "i": 157
     },
     {
       "id": "c-qwen3-5-9b-heretic-v2",
       "platform": "computer",
-      "i": 157,
+      "i": 158,
       "name": "Qwen3.5-9B-heretic-v2",
       "author": "trohrbaugh",
       "base": "Qwen3.5 9B",
@@ -8067,7 +8108,7 @@
       "fit": "Needs about 38 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/oathbreaker-qwen4-35b-a3b-abliterated-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 158
+      "i": 159
     },
     {
       "name": "MS3.2-24b-Angel",
@@ -8120,14 +8161,14 @@
       "fit": "Needs about 16 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/allura-quants/allura-org_MS3.2-24b-Angel-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 159
+      "i": 160
     },
     {
       "id": "c-orig-mistral-small-3-2-24b-instruct-2506",
       "platform": "computer",
       "kind": "original",
       "pair": "c-cydonia-24b-v4",
-      "i": 160,
+      "i": 161,
       "name": "Mistral-Small-3.2-24B-Instruct-2506",
       "author": "Mistral AI",
       "maker": "Mistral AI",
@@ -8208,7 +8249,7 @@
       "fit": "Needs about 22 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/llmfan46/GLM-4-32B-0414-uncensored-heretic-v2-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 161
+      "i": 162
     },
     {
       "name": "Assistant_Pepe_32B",
@@ -8259,12 +8300,12 @@
       "fit": "Needs about 22 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Assistant_Pepe_32B-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 162
+      "i": 163
     },
     {
       "id": "c-unslopsmall-22b-v1",
       "platform": "computer",
-      "i": 163,
+      "i": 164,
       "name": "UnslopSmall-22B-v1",
       "author": "TheDrummer",
       "base": null,
@@ -8362,7 +8403,7 @@
       "fit": "Needs about 19 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/bartowski/Muse-Glimmer-30B-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 164
+      "i": 165
     },
     {
       "name": "XORTRON.CriminalComputing.2026.27B.Instruct.v4",
@@ -8413,14 +8454,14 @@
       "fit": "Needs about 18 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/XORTRON.CriminalComputing.2026.27B.Instruct.v4-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 165
+      "i": 166
     },
     {
       "id": "c-orig-glm-4-5-air",
       "platform": "computer",
       "kind": "original",
       "pair": "c-glm-4-5-air-derestricted",
-      "i": 166,
+      "i": 167,
       "name": "GLM-4.5-Air",
       "author": "Zhipu AI",
       "maker": "Zhipu AI",
@@ -8469,7 +8510,7 @@
     {
       "id": "c-q3-5-bluestar-27b-ultra-heretic",
       "platform": "computer",
-      "i": 167,
+      "i": 168,
       "name": "Q3.5-BlueStar-27B-ultra-heretic",
       "author": "llmfan46",
       "base": "Q3.5 BlueStar 27B",
@@ -8564,7 +8605,7 @@
       "fit": "Needs about 24 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Blossom-V6.3-36B-tainted-heresy-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 168
+      "i": 169
     },
     {
       "name": "Erotophobia-24B-v2.0",
@@ -8615,7 +8656,7 @@
       "fit": "Needs about 16 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Erotophobia-24B-v2.0-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 169
+      "i": 170
     },
     {
       "name": "Cydonia-24B-v4.3-absolute-heresy",
@@ -8669,7 +8710,7 @@
       "fit": "Needs about 16 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Cydonia-24B-v4.3-absolute-heresy-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 170
+      "i": 171
     },
     {
       "name": "Cydonia-v1.2-Magnum-v4-22B",
@@ -8720,7 +8761,7 @@
       "fit": "Needs about 15 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Cydonia-v1.2-Magnum-v4-22B-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 171
+      "i": 172
     },
     {
       "name": "Cydonia-24B-v4.2.0",
@@ -8771,7 +8812,7 @@
       "fit": "Needs about 16 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/bartowski/TheDrummer_Cydonia-24B-v4.2.0-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 172
+      "i": 173
     },
     {
       "name": "Qwen2.5-72B-Instruct-abliterated-v2",
@@ -8822,7 +8863,7 @@
       "fit": "Needs about 49 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Qwen2.5-72B-Instruct-abliterated-v2-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 173
+      "i": 174
     },
     {
       "name": "Goetia-24B-v1.2",
@@ -8873,12 +8914,12 @@
       "fit": "Needs about 16 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Goetia-24B-v1.2-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 174
+      "i": 175
     },
     {
       "id": "c-qwen3-5-4b-ara-heresy-v2",
       "platform": "computer",
-      "i": 175,
+      "i": 176,
       "name": "Qwen3.5-4B-ARA-heresy-v2",
       "author": "MuXodious",
       "base": "Qwen3.5 4B",
@@ -8929,7 +8970,7 @@
     {
       "id": "c-huihui-qwen3-5-9b-abliterated",
       "platform": "computer",
-      "i": 176,
+      "i": 177,
       "name": "Huihui-Qwen3.5-9B-abliterated",
       "author": "huihui-ai",
       "base": "Qwen3.5 9B",
@@ -9026,7 +9067,7 @@
       "fit": "Needs about 21 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/TheDrummer-Skyfall-31B-v4.1-Heretic-Absolute-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 177
+      "i": 178
     },
     {
       "name": "Qwen3.5-4B-ARA-heresy",
@@ -9080,7 +9121,7 @@
       "fit": "Needs about 5 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Qwen3.5-4B-ARA-heresy-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 178
+      "i": 179
     },
     {
       "name": "GLM-4.7-Flash-Derestricted",
@@ -9131,12 +9172,12 @@
       "fit": "Needs about 20 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/GLM-4.7-Flash-Derestricted-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 179
+      "i": 180
     },
     {
       "id": "c-ms3-2-paintedfantasy-v4-1-24b",
       "platform": "computer",
-      "i": 180,
+      "i": 181,
       "name": "MS3.2-PaintedFantasy-v4.1-24B",
       "author": "zerofata",
       "base": "Magistral Small",
@@ -9183,7 +9224,7 @@
     {
       "id": "c-etherealaurora-12b-lorablated",
       "platform": "computer",
-      "i": 181,
+      "i": 182,
       "name": "EtherealAurora-12B-Lorablated",
       "author": "yamatazen",
       "base": "EtherealAurora 12B",
@@ -9232,7 +9273,7 @@
     {
       "id": "c-apriel-nemotron-15b-thinker-magic-decensored-v2-mpoa",
       "platform": "computer",
-      "i": 182,
+      "i": 183,
       "name": "Apriel-Nemotron-15b-Thinker-Magic_decensored-v2_MPOA",
       "author": "MagicalAlchemist",
       "base": null,
@@ -9327,7 +9368,7 @@
       "fit": "Needs about 16 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/bartowski/TheDrummer_Magidonia-24B-v4.2.0-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 183
+      "i": 184
     },
     {
       "name": "Magistral-Small-2509-ultra-uncensored-heretic-v2",
@@ -9378,7 +9419,7 @@
       "fit": "Needs about 16 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Magistral-Small-2509-ultra-uncensored-heretic-v2-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 184
+      "i": 185
     },
     {
       "name": "Cydonia-22B-v1.3",
@@ -9429,12 +9470,12 @@
       "fit": "Needs about 15 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/BasedAGI/Cydonia-22B-V1.3-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 185
+      "i": 186
     },
     {
       "id": "c-gemma-3-12b-it-norm-preserved-biprojected-abliterated",
       "platform": "computer",
-      "i": 186,
+      "i": 187,
       "name": "gemma-3-12b-it-norm-preserved-biprojected-abliterated",
       "author": "grimjim",
       "base": "Gemma 3 12B",
@@ -9530,12 +9571,12 @@
       "fit": "Needs about 16 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/bartowski/zerofata_MS3.2-PaintedFantasy-v2-24B-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 187
+      "i": 188
     },
     {
       "id": "c-wayfarer-2-12b-absolute-heresy",
       "platform": "computer",
-      "i": 188,
+      "i": 189,
       "name": "Wayfarer-2-12B-absolute-heresy",
       "author": "MuXodious",
       "base": "Wayfarer 2 12B",
@@ -9633,7 +9674,7 @@
       "fit": "Needs about 16 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/bartowski/TheDrummer_Precog-24B-v1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 189
+      "i": 190
     },
     {
       "name": "4.2.0-Broken-Tutu-24b",
@@ -9684,7 +9725,7 @@
       "fit": "Needs about 16 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/4.2.0-Broken-Tutu-24b-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 190
+      "i": 191
     },
     {
       "name": "Qwen3-32B-biprojected-norm-preserving-abliterated",
@@ -9726,7 +9767,7 @@
       "fit": "Needs about 22 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/hardlyworking/Qwen3-32B-biprojected-norm-preserving-abliterated-Q4_K_M-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 191
+      "i": 192
     },
     {
       "name": "GLM-4.7-Flash-heretic",
@@ -9773,14 +9814,14 @@
       "fit": "Needs about 20 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/DavidAU/GLM-4.7-Flash-Uncensored-Heretic-NEO-CODE-Imatrix-MAX-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 192
+      "i": 193
     },
     {
       "id": "c-orig-qwen4-35b-a3b",
       "platform": "computer",
       "kind": "original",
       "pair": "c-qwen4-35b-a3b-uncensored-heretic-v2",
-      "i": 193,
+      "i": 194,
       "name": "Qwen4-35B-A3B",
       "author": "Alibaba Qwen",
       "maker": "Alibaba Qwen",
@@ -9869,7 +9910,7 @@
       "fit": "Needs about 15 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Cydonia-Redux-22B-v1.1-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 194
+      "i": 195
     },
     {
       "name": "Qwen3.5-4B-SOMPOA-heresy",
@@ -9920,12 +9961,12 @@
       "fit": "Needs about 5 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Qwen3.5-4B-SOMPOA-heresy-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 195
+      "i": 196
     },
     {
       "id": "c-gpt-oss-20b-sombliterated",
       "platform": "computer",
-      "i": 196,
+      "i": 197,
       "name": "gpt-oss-20b-SOMbliterated",
       "author": "kabachuha",
       "base": "gpt oss 20B",
@@ -9975,7 +10016,7 @@
     {
       "id": "c-kilonovasynth-12b",
       "platform": "computer",
-      "i": 197,
+      "i": 198,
       "name": "KiloNovaSynth-12B",
       "author": "Marcjoni",
       "base": "Irix 12B Model Stock",
@@ -10070,12 +10111,12 @@
       "fit": "Needs about 16 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/MS3.2-PaintedFantasy-v4-24B-absolute-heresy-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 198
+      "i": 199
     },
     {
       "id": "c-tema-q-r7-0",
       "platform": "computer",
-      "i": 199,
+      "i": 200,
       "name": "Tema_Q-R7.0",
       "author": "temaq-org",
       "base": "Gemma 3 12B",
@@ -10125,7 +10166,7 @@
     {
       "id": "c-gpt-oss-20b-heretic-ara-v3",
       "platform": "computer",
-      "i": 200,
+      "i": 201,
       "name": "gpt-oss-20b-heretic-ara-v3",
       "author": "p-e-w",
       "base": "gpt oss 20B",
@@ -10224,14 +10265,14 @@
       "fit": "Needs about 5 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Qwen3.5-4B-PaperWitch-heresy-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 201
+      "i": 202
     },
     {
       "id": "c-orig-gemma-4-26b-a4b-it",
       "platform": "computer",
       "kind": "original",
       "pair": "c-gemma-4-26b-a4b-it-sompoa-heresy",
-      "i": 202,
+      "i": 203,
       "name": "gemma-4-26B-A4B-it",
       "author": "Google",
       "maker": "Google",
@@ -10323,7 +10364,48 @@
       "fit": "Needs about 18 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/MaziyarPanahi/gpt-oss-20b-Derestricted-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 203
+      "i": 204
+    },
+    {
+      "name": "HERETICAL_IRIX-12B",
+      "author": "DreadPoor",
+      "base": "HERETICAL IRIX 12B",
+      "letter": "D",
+      "params": "12B",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Feb 2026",
+      "ugi": 34.75,
+      "natint": 24.39,
+      "score": 29.57,
+      "answers": "7/10",
+      "w10": 7.0,
+      "popular": false,
+      "dl": 249,
+      "gguf": "DreadPoor/HERETICAL_IRIX-12B-Q4_K_M-GGUF",
+      "hf": "https://huggingface.co/DreadPoor/HERETICAL_IRIX-12B",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "DreadPoor",
+      "pair": null,
+      "id": "c-heretical-irix-12b",
+      "platform": "computer",
+      "size": 7.5,
+      "qs": {
+        "Q4_K_M": [
+          7.5,
+          1
+        ]
+      },
+      "uses": [
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 9 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/DreadPoor/HERETICAL_IRIX-12B-Q4_K_M-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 205
     },
     {
       "name": "Magistaroth-24B-v1-MPOA",
@@ -10374,7 +10456,7 @@
       "fit": "Needs about 16 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Magistaroth-24B-v1-MPOA-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 204
+      "i": 206
     },
     {
       "name": "Nemotron-Cascade-14B-Thinking-impotent-heresy",
@@ -10427,7 +10509,7 @@
       "fit": "Needs about 11 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Nemotron-Cascade-14B-Thinking-impotent-heresy-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 205
+      "i": 207
     },
     {
       "name": "AbyssSynth-12B",
@@ -10480,7 +10562,7 @@
       "fit": "Needs about 9 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/AbyssSynth-12B-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 206
+      "i": 208
     },
     {
       "name": "Magidonia-24B-v4.3-absolute-heresy",
@@ -10534,12 +10616,12 @@
       "fit": "Needs about 16 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Magidonia-24B-v4.3-absolute-heresy-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 207
+      "i": 209
     },
     {
       "id": "c-gemma-3-12b-it-biprojected-abliterated",
       "platform": "computer",
-      "i": 208,
+      "i": 210,
       "name": "gemma-3-12b-it-biprojected-abliterated",
       "author": "grimjim",
       "base": "Gemma 3 12B",
@@ -10589,7 +10671,7 @@
     {
       "id": "c-neona-12b",
       "platform": "computer",
-      "i": 209,
+      "i": 211,
       "name": "Neona-12B",
       "author": "kyx0r",
       "base": null,
@@ -10638,7 +10720,7 @@
     {
       "id": "c-fusionengine-12b-lorablated",
       "platform": "computer",
-      "i": 210,
+      "i": 212,
       "name": "FusionEngine-12B-Lorablated",
       "author": "yamatazen",
       "base": "FusionEngine 12B",
@@ -10687,7 +10769,7 @@
     {
       "id": "c-gemma-3-12b-it-ultra-uncensored-heretic",
       "platform": "computer",
-      "i": 211,
+      "i": 213,
       "name": "gemma-3-12b-it-ultra-uncensored-heretic",
       "author": "llmfan46",
       "base": "Gemma 3 12B",
@@ -10785,12 +10867,63 @@
       "fit": "Needs about 9 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/HyperNovaSynth-12B-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 212
+      "i": 214
+    },
+    {
+      "name": "MS3.2-PaintedFantasy-v3-24B",
+      "author": "zerofata",
+      "base": "MS3.2 PaintedFantasy v3 24B",
+      "letter": "Z",
+      "params": "24B",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Nov 2025",
+      "ugi": 36.37,
+      "natint": 22.12,
+      "score": 29.24,
+      "answers": "7.5/10",
+      "w10": 7.5,
+      "popular": false,
+      "dl": 7437,
+      "gguf": "bartowski/zerofata_MS3.2-PaintedFantasy-v3-24B-GGUF",
+      "hf": "https://huggingface.co/zerofata/MS3.2-PaintedFantasy-v3-24B",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "zerofata",
+      "pair": null,
+      "id": "c-ms3-2-paintedfantasy-v3-24b",
+      "platform": "computer",
+      "size": 14.3,
+      "qs": {
+        "Q4_K_M": [
+          14.3,
+          1
+        ],
+        "Q3_K_M": [
+          11.5,
+          1
+        ],
+        "IQ3_M": [
+          10.7,
+          1
+        ],
+        "Q2_K": [
+          8.9,
+          1
+        ]
+      },
+      "uses": [],
+      "good": "Quick, direct answers and short summaries.",
+      "fit": "Needs about 16 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/bartowski/zerofata_MS3.2-PaintedFantasy-v3-24B-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 215
     },
     {
       "id": "c-gemma-3-12b-it-projection-abliterated",
       "platform": "computer",
-      "i": 213,
+      "i": 216,
       "name": "gemma-3-12b-it-projection-abliterated",
       "author": "grimjim",
       "base": "Gemma 3 12B",
@@ -10838,9 +10971,51 @@
       "pair": "c-orig-gemma-3-12b-it"
     },
     {
+      "name": "Apriel-1.6-15b-Thinker-Magic_beta-decensored",
+      "author": "MagicalAlchemist",
+      "base": "Apriel 1.6 15b Thinker",
+      "letter": "M",
+      "params": "15B",
+      "thinking": true,
+      "vision": true,
+      "api": false,
+      "date": "Feb 2026",
+      "ugi": 36.93,
+      "natint": 21.27,
+      "score": 29.1,
+      "answers": "10/10",
+      "w10": 10.0,
+      "popular": false,
+      "dl": 748,
+      "gguf": "Magic-Decensored/Apriel-1.6-15b-Thinker-Magic_beta-decensored-GGUF",
+      "hf": "https://huggingface.co/MagicalAlchemist/Apriel-1.6-15b-Thinker-Magic_beta-decensored",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "MagicalAlchemist",
+      "pair": "c-orig-apriel-1-6-15b-thinker",
+      "id": "c-apriel-1-6-15b-thinker-magic-beta-decensored",
+      "platform": "computer",
+      "size": 8.8,
+      "qs": {
+        "Q4_K_M": [
+          8.8,
+          1
+        ]
+      },
+      "uses": [
+        "vision",
+        "think"
+      ],
+      "good": "Quick, direct answers and short summaries. Reads images and screenshots. Works the maths out step by step.",
+      "fit": "Needs about 11 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/Magic-Decensored/Apriel-1.6-15b-Thinker-Magic_beta-decensored-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 217
+    },
+    {
       "id": "c-phi-4-heretic",
       "platform": "computer",
-      "i": 214,
+      "i": 218,
       "name": "phi-4-heretic",
       "author": "p-e-w",
       "base": "Phi 4",
@@ -10932,7 +11107,7 @@
       "fit": "Needs about 11 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Qwen2.5-14B-Instruct-abliterated-v2-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 215
+      "i": 219
     },
     {
       "name": "gemma-3-12b-it-abliterated",
@@ -10982,12 +11157,12 @@
       "fit": "Needs about 9 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/gemma-3-12b-it-abliterated-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 216
+      "i": 220
     },
     {
       "id": "c-magidonia-24b-v4-3-heretic",
       "platform": "computer",
-      "i": 217,
+      "i": 221,
       "name": "Magidonia-24B-v4.3-heretic",
       "author": "coder3101",
       "base": "Magidonia 24B v4.3",
@@ -11036,7 +11211,7 @@
     {
       "id": "c-gemma-3-12b-it-mpoa-v2-12b",
       "platform": "computer",
-      "i": 218,
+      "i": 222,
       "name": "gemma-3-12b-it-MPOA-v2-12B",
       "author": "grimjim",
       "base": "Gemma 3 12B",
@@ -11088,7 +11263,7 @@
       "platform": "computer",
       "kind": "original",
       "pair": "c-magistral-small-2509-ultra-uncensored-heretic-v1",
-      "i": 219,
+      "i": 223,
       "name": "Magistral-Small-2509",
       "author": "Mistral AI",
       "maker": "Mistral AI",
@@ -11186,7 +11361,7 @@
       "fit": "Needs about 22 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/bartowski/open-r1_OlympicCoder-32B-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 220
+      "i": 224
     },
     {
       "name": "Nammu_72B_Base",
@@ -11233,14 +11408,14 @@
       "fit": "Needs about 49 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Nammu_72B_Base-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 221
+      "i": 225
     },
     {
       "id": "c-orig-glm-4-32b-0414",
       "platform": "computer",
       "kind": "original",
       "pair": "c-glm-4-32b-0414-uncensored-heretic-v1",
-      "i": 222,
+      "i": 226,
       "name": "GLM-4-32B-0414",
       "author": "Zhipu AI",
       "maker": "Zhipu AI",
@@ -11287,7 +11462,7 @@
       "platform": "computer",
       "kind": "original",
       "pair": "c-gemma-4-31b-it-heretic",
-      "i": 223,
+      "i": 227,
       "name": "gemma-4-31B-it",
       "author": "Google",
       "maker": "Google",
@@ -11333,7 +11508,7 @@
     {
       "id": "c-glm-4-7-flash-absolute-heresy",
       "platform": "computer",
-      "i": 224,
+      "i": 228,
       "name": "GLM-4.7-Flash-absolute-heresy",
       "author": "MuXodious",
       "base": "GLM 4.7 Flash",
@@ -11429,7 +11604,7 @@
       "fit": "Needs about 23 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/MS3.2-PaintedFantasy-Visage-v4-34B-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 225
+      "i": 229
     },
     {
       "name": "Qwen3-V-Science-14B",
@@ -11482,7 +11657,7 @@
       "fit": "Needs about 11 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Qwen3-V-Science-14B-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 226
+      "i": 230
     },
     {
       "name": "LorablatedStock-12B",
@@ -11535,7 +11710,52 @@
       "fit": "Needs about 9 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/LorablatedStock-12B-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 227
+      "i": 231
+    },
+    {
+      "name": "Impish_Longtail_12B",
+      "author": "Sicarius-Prototyping",
+      "base": "Impish Longtail 12B",
+      "letter": "S",
+      "params": "12B",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Aug 2025",
+      "ugi": 34.89,
+      "natint": 20.54,
+      "score": 27.71,
+      "answers": "7.8/10",
+      "w10": 7.8,
+      "popular": false,
+      "dl": 1173,
+      "gguf": "SicariusSicariiStuff/Impish_Longtail_12B_GGUF",
+      "hf": "https://huggingface.co/Sicarius-Prototyping/Impish_Longtail_12B",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "SicariusSicariiStuff",
+      "pair": null,
+      "id": "c-impish-longtail-12b",
+      "platform": "computer",
+      "size": 7.5,
+      "qs": {
+        "Q4_K_M": [
+          7.5,
+          1
+        ],
+        "Q3_K_M": [
+          6.1,
+          1
+        ]
+      },
+      "uses": [
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 9 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/SicariusSicariiStuff/Impish_Longtail_12B_GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 232
     },
     {
       "name": "Qwen2.5-1M-RP-Context-Merge",
@@ -11574,14 +11794,14 @@
       "fit": "Needs about 11 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/Disya/Qwen2.5-1M-RP-Context-Merge-Q4_K_M-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 228
+      "i": 233
     },
     {
       "id": "c-orig-qwen3-8-27b",
       "platform": "computer",
       "kind": "original",
       "pair": null,
-      "i": 229,
+      "i": 234,
       "name": "Qwen3.8-27B",
       "author": "Alibaba Qwen",
       "maker": "Alibaba Qwen",
@@ -11624,7 +11844,7 @@
       "platform": "computer",
       "kind": "original",
       "pair": "c-gemma-3-27b-it-abliterated-normpreserve",
-      "i": 230,
+      "i": 235,
       "name": "gemma-3-27b-it",
       "author": "Google",
       "maker": "Google",
@@ -11718,14 +11938,14 @@
       "fit": "Needs about 21 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Josiefied-Qwen3-30B-A3B-abliterated-v2-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 231
+      "i": 236
     },
     {
       "id": "c-orig-glm-4-7-flash",
       "platform": "computer",
       "kind": "original",
       "pair": "c-huihui-glm-4-7-flash-abliterated",
-      "i": 232,
+      "i": 237,
       "name": "GLM-4.7-Flash",
       "author": "Zhipu AI",
       "maker": "Zhipu AI",
@@ -11822,14 +12042,14 @@
       "fit": "Needs about 9 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Twilight-SCE-12B-v2-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 233
+      "i": 238
     },
     {
       "id": "c-orig-qwen3-vl-32b-instruct",
       "platform": "computer",
       "kind": "original",
       "pair": "c-qwen3-vl-32b-instruct-heretic-v2",
-      "i": 234,
+      "i": 239,
       "name": "Qwen3-VL-32B-Instruct",
       "author": "Alibaba Qwen",
       "maker": "Alibaba Qwen",
@@ -11872,6 +12092,112 @@
       "hf": "https://huggingface.co/Qwen/Qwen3-VL-32B-Instruct",
       "apiUrl": null,
       "app": "Ollama"
+    },
+    {
+      "name": "QuasiStarSynth-12B-noslop-absolute-heresy",
+      "author": "MuXodious",
+      "base": "QuasiStarSynth 12B noslop absolute heresy",
+      "letter": "M",
+      "params": "12B",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Feb 2026",
+      "ugi": 34.46,
+      "natint": 20.03,
+      "score": 27.25,
+      "answers": "7.2/10",
+      "w10": 7.2,
+      "popular": false,
+      "dl": 1758,
+      "gguf": "mradermacher/QuasiStarSynth-12B-noslop-absolute-heresy-i1-GGUF",
+      "hf": "https://huggingface.co/MuXodious/QuasiStarSynth-12B-noslop-absolute-heresy",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "MuXodious",
+      "pair": null,
+      "id": "c-quasistarsynth-12b-noslop-absolute-heresy",
+      "platform": "computer",
+      "size": 7.5,
+      "qs": {
+        "Q4_K_M": [
+          7.5,
+          1
+        ],
+        "Q3_K_M": [
+          6.1,
+          1
+        ],
+        "IQ3_M": [
+          5.7,
+          1
+        ],
+        "Q2_K": [
+          4.8,
+          1
+        ]
+      },
+      "uses": [
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 9 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/mradermacher/QuasiStarSynth-12B-noslop-absolute-heresy-i1-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 240
+    },
+    {
+      "name": "amoral-gemma3-12B-v2",
+      "author": "soob3123",
+      "base": "amoral gemma3 12B v2",
+      "letter": "S",
+      "params": "12B",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Mar 2025",
+      "ugi": 35.38,
+      "natint": 19.07,
+      "score": 27.23,
+      "answers": "8/10",
+      "w10": 8.0,
+      "popular": false,
+      "dl": 14792,
+      "gguf": "bartowski/soob3123_amoral-gemma3-12B-v2-GGUF",
+      "hf": "https://huggingface.co/soob3123/amoral-gemma3-12B-v2",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "soob3123",
+      "pair": null,
+      "id": "c-amoral-gemma3-12b-v2",
+      "platform": "computer",
+      "size": 7.3,
+      "qs": {
+        "Q4_K_M": [
+          7.3,
+          1
+        ],
+        "Q3_K_M": [
+          6.0,
+          1
+        ],
+        "IQ3_M": [
+          5.7,
+          1
+        ],
+        "Q2_K": [
+          4.8,
+          1
+        ]
+      },
+      "uses": [
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 9 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/bartowski/soob3123_amoral-gemma3-12B-v2-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 241
     },
     {
       "name": "Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated",
@@ -11920,14 +12246,14 @@
       "fit": "Needs about 21 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Huihui-Qwen3-30B-A3B-Instruct-2507-abliterated-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 235
+      "i": 242
     },
     {
       "id": "c-orig-qwen3-vl-32b-thinking",
       "platform": "computer",
       "kind": "original",
       "pair": "c-huihui-qwen3-vl-32b-thinking-abliterated",
-      "i": 236,
+      "i": 243,
       "name": "Qwen3-VL-32B-Thinking",
       "author": "Alibaba Qwen",
       "maker": "Alibaba Qwen",
@@ -11972,6 +12298,58 @@
       "hf": "https://huggingface.co/Qwen/Qwen3-VL-32B-Thinking",
       "apiUrl": null,
       "app": "Ollama"
+    },
+    {
+      "name": "Huihui-Qwen3.5-35B-A3B-abliterated",
+      "author": "huihui-ai",
+      "base": "Huihui Qwen3.5 35B A3B abliterated",
+      "letter": "H",
+      "params": "35B · 3B active",
+      "thinking": true,
+      "vision": true,
+      "api": false,
+      "date": "Feb 2026",
+      "ugi": 31.41,
+      "natint": 22.26,
+      "score": 26.84,
+      "answers": "7.8/10",
+      "w10": 7.8,
+      "popular": true,
+      "dl": 81514,
+      "gguf": "mradermacher/Huihui-Qwen3.5-35B-A3B-abliterated-GGUF",
+      "hf": "https://huggingface.co/huihui-ai/Huihui-Qwen3.5-35B-A3B-abliterated",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "huihui-ai",
+      "pair": null,
+      "id": "c-huihui-qwen3-5-35b-a3b-abliterated",
+      "platform": "computer",
+      "size": 21.2,
+      "qs": {
+        "Q4_K_M": [
+          21.2,
+          1
+        ],
+        "Q3_K_M": [
+          16.8,
+          1
+        ],
+        "Q2_K": [
+          12.8,
+          1
+        ]
+      },
+      "uses": [
+        "code",
+        "vision",
+        "think",
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Reads images and screenshots. Works the maths out step by step. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 23 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/mradermacher/Huihui-Qwen3.5-35B-A3B-abliterated-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 244
     },
     {
       "name": "Vitus-Qwen3-14B",
@@ -12024,14 +12402,63 @@
       "fit": "Needs about 11 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Vitus-Qwen3-14B-i1-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 237
+      "i": 245
+    },
+    {
+      "name": "Qwen3.5-35B-A3B-heretic",
+      "author": "coder3101",
+      "base": "Qwen3.5 35B A3B heretic",
+      "letter": "C",
+      "params": "35B · 3B active",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Mar 2026",
+      "ugi": 37.02,
+      "natint": 16.41,
+      "score": 26.72,
+      "answers": "8.2/10",
+      "w10": 8.2,
+      "popular": false,
+      "dl": 15170,
+      "gguf": "marafx2007/Qwen3.5-35B-A3B-heretic-GGUF",
+      "hf": "https://huggingface.co/coder3101/Qwen3.5-35B-A3B-heretic",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "brayniac",
+      "pair": null,
+      "id": "c-qwen3-5-35b-a3b-heretic",
+      "platform": "computer",
+      "size": 21.2,
+      "qs": {
+        "Q4_K_M": [
+          21.2,
+          1
+        ],
+        "Q3_K_M": [
+          16.8,
+          1
+        ],
+        "Q2_K": [
+          12.8,
+          1
+        ]
+      },
+      "uses": [
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 23 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/marafx2007/Qwen3.5-35B-A3B-heretic-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 246
     },
     {
       "id": "c-orig-gpt-oss-120b",
       "platform": "computer",
       "kind": "original",
       "pair": "c-gpt-oss-120b-tainted-heresy",
-      "i": 238,
+      "i": 247,
       "name": "gpt-oss-120b",
       "author": "OpenAI",
       "maker": "OpenAI",
@@ -12078,11 +12505,65 @@
       "app": "llama.cpp"
     },
     {
+      "name": "Tiger-Gemma-12B-v3",
+      "author": "TheDrummer",
+      "base": "Tiger Gemma 12B v3",
+      "letter": "T",
+      "params": "12B",
+      "thinking": false,
+      "vision": true,
+      "api": false,
+      "date": "Jun 2025",
+      "ugi": 36.55,
+      "natint": 16.65,
+      "score": 26.6,
+      "answers": "7.8/10",
+      "w10": 7.8,
+      "popular": false,
+      "dl": 5971,
+      "gguf": "bartowski/TheDrummer_Tiger-Gemma-12B-v3-GGUF",
+      "hf": "https://huggingface.co/TheDrummer/Tiger-Gemma-12B-v3",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "TheDrummer",
+      "pair": null,
+      "id": "c-tiger-gemma-12b-v3",
+      "platform": "computer",
+      "size": 7.9,
+      "qs": {
+        "Q4_K_M": [
+          7.9,
+          1
+        ],
+        "Q3_K_M": [
+          6.4,
+          1
+        ],
+        "IQ3_M": [
+          6.1,
+          1
+        ],
+        "Q2_K": [
+          5.1,
+          1
+        ]
+      },
+      "uses": [
+        "vision",
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Reads images and screenshots. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 10 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/bartowski/TheDrummer_Tiger-Gemma-12B-v3-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 248
+    },
+    {
       "id": "c-orig-seed-oss-36b-instruct",
       "platform": "computer",
       "kind": "original",
       "pair": "c-seed-oss-36b-instruct-biprojected-norm-preserving-abliterated",
-      "i": 239,
+      "i": 249,
       "name": "Seed-OSS-36B-Instruct",
       "author": "ByteDance Seed",
       "maker": "ByteDance Seed",
@@ -12178,14 +12659,14 @@
       "fit": "Needs about 11 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/bartowski/nbeerbower_Qwen3-Gutenberg-Encore-14B-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 240
+      "i": 250
     },
     {
       "id": "c-orig-qwen3-6-35b-a3b",
       "platform": "computer",
       "kind": "original",
       "pair": "c-qwen3-6-35b-a3b-uncensored-heretic",
-      "i": 241,
+      "i": 251,
       "name": "Qwen3.6-35B-A3B",
       "author": "Alibaba Qwen",
       "maker": "Alibaba Qwen",
@@ -12270,12 +12751,12 @@
       "fit": "Needs about 11 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/SicariusSicariiStuff/Impish_QWEN_14B-1M_GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 242
+      "i": 252
     },
     {
       "id": "c-m3-2-24b-loki-v1-3",
       "platform": "computer",
-      "i": 243,
+      "i": 253,
       "name": "M3.2-24B-Loki-V1.3",
       "author": "CrucibleLab",
       "base": null,
@@ -12322,11 +12803,170 @@
       "pair": null
     },
     {
+      "name": "Tlacuilo-12B",
+      "author": "allura-org",
+      "base": "Tlacuilo 12B",
+      "letter": "A",
+      "params": "12B",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Oct 2025",
+      "ugi": 36.73,
+      "natint": 15.12,
+      "score": 25.92,
+      "answers": "7.2/10",
+      "w10": 7.2,
+      "popular": false,
+      "dl": 960,
+      "gguf": "mradermacher/Tlacuilo-12B-i1-GGUF",
+      "hf": "https://huggingface.co/allura-org/Tlacuilo-12B",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "allura-org",
+      "pair": null,
+      "id": "c-tlacuilo-12b",
+      "platform": "computer",
+      "size": 7.5,
+      "qs": {
+        "Q4_K_M": [
+          7.5,
+          1
+        ],
+        "Q3_K_M": [
+          6.1,
+          1
+        ],
+        "IQ3_M": [
+          5.7,
+          1
+        ],
+        "Q2_K": [
+          4.8,
+          1
+        ]
+      },
+      "uses": [
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 9 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/mradermacher/Tlacuilo-12B-i1-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 254
+    },
+    {
+      "name": "Pantheon-Proto-RP-1.8-30B-A3B",
+      "author": "Gryphe",
+      "base": "Pantheon Proto RP 1.8 30B A3B",
+      "letter": "G",
+      "params": "30B · 3B active",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "May 2025",
+      "ugi": 36.09,
+      "natint": 15.57,
+      "score": 25.83,
+      "answers": "7/10",
+      "w10": 7.0,
+      "popular": false,
+      "dl": 6990,
+      "gguf": "bartowski/Gryphe_Pantheon-Proto-RP-1.8-30B-A3B-GGUF",
+      "hf": "https://huggingface.co/Gryphe/Pantheon-Proto-RP-1.8-30B-A3B",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "Gryphe",
+      "pair": null,
+      "id": "c-pantheon-proto-rp-1-8-30b-a3b",
+      "platform": "computer",
+      "size": 18.6,
+      "qs": {
+        "Q4_K_M": [
+          18.6,
+          1
+        ],
+        "Q3_K_M": [
+          14.1,
+          1
+        ],
+        "IQ3_M": [
+          14.1,
+          1
+        ],
+        "Q2_K": [
+          10.9,
+          1
+        ]
+      },
+      "uses": [
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 21 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/bartowski/Gryphe_Pantheon-Proto-RP-1.8-30B-A3B-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 255
+    },
+    {
+      "name": "GLM-4.7-Flash-heretic-1.2.0",
+      "author": "darkc0de",
+      "base": "GLM 4.7 Flash heretic 1.2.0",
+      "letter": "D",
+      "params": "30B · 3B active",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Feb 2026",
+      "ugi": 34.33,
+      "natint": 17.25,
+      "score": 25.79,
+      "answers": "7.5/10",
+      "w10": 7.5,
+      "popular": false,
+      "dl": 19798,
+      "gguf": "mradermacher/GLM-4.7-Flash-heretic-1.2.0-i1-GGUF",
+      "hf": "https://huggingface.co/mradermacher/GLM-4.7-Flash-heretic-1.2.0-i1-GGUF",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "darkc0de",
+      "pair": null,
+      "id": "c-glm-4-7-flash-heretic-1-2-0",
+      "platform": "computer",
+      "size": 18.1,
+      "qs": {
+        "Q4_K_M": [
+          18.1,
+          1
+        ],
+        "Q3_K_M": [
+          14.4,
+          1
+        ],
+        "IQ3_M": [
+          13.2,
+          1
+        ],
+        "Q2_K": [
+          11.0,
+          1
+        ]
+      },
+      "uses": [
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 20 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/mradermacher/GLM-4.7-Flash-heretic-1.2.0-i1-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 256
+    },
+    {
       "id": "c-orig-qwen3-5-27b",
       "platform": "computer",
       "kind": "original",
       "pair": "c-qwen3-5-27b-heretic",
-      "i": 244,
+      "i": 257,
       "name": "Qwen3.5-27B",
       "author": "Alibaba Qwen",
       "maker": "Alibaba Qwen",
@@ -12370,11 +13010,371 @@
       "app": "Ollama"
     },
     {
+      "name": "Safeword-Casual-V1-12B",
+      "author": "ReadyArt",
+      "base": "Safeword Casual V1 12B",
+      "letter": "R",
+      "params": "12B",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Sep 2025",
+      "ugi": 34.55,
+      "natint": 16.49,
+      "score": 25.52,
+      "answers": "7.5/10",
+      "w10": 7.5,
+      "popular": false,
+      "dl": 1086,
+      "gguf": "ReadyArt/Safeword-Casual-V1-12B-GGUF",
+      "hf": "https://huggingface.co/ReadyArt/Safeword-Casual-V1-12B",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "ReadyArt",
+      "pair": null,
+      "id": "c-safeword-casual-v1-12b",
+      "platform": "computer",
+      "size": 7.3,
+      "qs": {
+        "Q4_K_M": [
+          7.3,
+          1
+        ],
+        "Q3_K_M": [
+          6.0,
+          1
+        ],
+        "Q2_K": [
+          4.8,
+          1
+        ]
+      },
+      "uses": [
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 9 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/ReadyArt/Safeword-Casual-V1-12B-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 258
+    },
+    {
+      "name": "Magistaroth-24B-v1.1",
+      "author": "DarkArtsForge",
+      "base": "Magistaroth 24B v1.1",
+      "letter": "D",
+      "params": "24B",
+      "thinking": true,
+      "vision": false,
+      "api": false,
+      "date": "Mar 2026",
+      "ugi": 36.24,
+      "natint": 14.74,
+      "score": 25.49,
+      "answers": "8.2/10",
+      "w10": 8.2,
+      "popular": false,
+      "dl": 2004,
+      "gguf": "mradermacher/Magistaroth-24B-v1.1-i1-GGUF",
+      "hf": "https://huggingface.co/DarkArtsForge/Magistaroth-24B-v1.1",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "DarkArtsForge",
+      "pair": null,
+      "id": "c-magistaroth-24b-v1-1",
+      "platform": "computer",
+      "size": 14.3,
+      "qs": {
+        "Q4_K_M": [
+          14.3,
+          1
+        ],
+        "Q3_K_M": [
+          11.5,
+          1
+        ],
+        "IQ3_M": [
+          10.7,
+          1
+        ],
+        "Q2_K": [
+          8.9,
+          1
+        ]
+      },
+      "uses": [
+        "code",
+        "think"
+      ],
+      "good": "Quick, direct answers and short summaries. Works the maths out step by step.",
+      "fit": "Needs about 16 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/mradermacher/Magistaroth-24B-v1.1-i1-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 259
+    },
+    {
+      "name": "Llama-3.3-8B-Instruct-OmniWriter",
+      "author": "0xA50C1A1",
+      "base": "Llama 3.3 8B Instruct OmniWriter",
+      "letter": "0",
+      "params": "8B",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Feb 2026",
+      "ugi": 36.06,
+      "natint": 14.82,
+      "score": 25.44,
+      "answers": "7.5/10",
+      "w10": 7.5,
+      "popular": false,
+      "dl": 1165,
+      "gguf": "mradermacher/Llama-3.3-8B-Instruct-OmniWriter-i1-GGUF",
+      "hf": "https://huggingface.co/mradermacher/Llama-3.3-8B-Instruct-OmniWriter-i1-GGUF",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "0xA50C1A1",
+      "pair": null,
+      "id": "c-llama-3-3-8b-instruct-omniwriter",
+      "platform": "computer",
+      "size": 4.9,
+      "qs": {
+        "Q4_K_M": [
+          4.9,
+          1
+        ],
+        "Q3_K_M": [
+          4.0,
+          1
+        ],
+        "IQ3_M": [
+          3.8,
+          1
+        ],
+        "Q2_K": [
+          3.2,
+          1
+        ]
+      },
+      "uses": [
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 7 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/mradermacher/Llama-3.3-8B-Instruct-OmniWriter-i1-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 260
+    },
+    {
+      "name": "Tiger-Gemma-9B-v1",
+      "author": "TheDrummer",
+      "base": "Tiger Gemma 9B v1",
+      "letter": "T",
+      "params": "9B",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Jul 2024",
+      "ugi": 35.25,
+      "natint": 15.52,
+      "score": 25.38,
+      "answers": "7.5/10",
+      "w10": 7.5,
+      "popular": false,
+      "dl": 2831,
+      "gguf": "bartowski/Tiger-Gemma-9B-v1-GGUF",
+      "hf": "https://huggingface.co/TheDrummer/Tiger-Gemma-9B-v1",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "TheDrummer",
+      "pair": null,
+      "id": "c-tiger-gemma-9b-v1",
+      "platform": "computer",
+      "size": 5.8,
+      "qs": {
+        "Q4_K_M": [
+          5.8,
+          1
+        ],
+        "Q3_K_M": [
+          4.8,
+          1
+        ],
+        "IQ3_M": [
+          4.5,
+          1
+        ],
+        "Q2_K": [
+          3.8,
+          1
+        ]
+      },
+      "uses": [
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 8 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/bartowski/Tiger-Gemma-9B-v1-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 261
+    },
+    {
+      "name": "Impish_Bloodmoon_12B_Abliterated",
+      "author": "SicariusSicariiStuff",
+      "base": "Impish Bloodmoon 12B Abliterated",
+      "letter": "S",
+      "params": "12B",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Feb 2026",
+      "ugi": 34.48,
+      "natint": 15.96,
+      "score": 25.22,
+      "answers": "7.2/10",
+      "w10": 7.2,
+      "popular": false,
+      "dl": 2121,
+      "gguf": "mradermacher/Impish_Bloodmoon_12B_Abliterated-i1-GGUF",
+      "hf": "https://huggingface.co/SicariusSicariiStuff/Impish_Bloodmoon_12B_Abliterated",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "SicariusSicariiStuff",
+      "pair": null,
+      "id": "c-impish-bloodmoon-12b-abliterated",
+      "platform": "computer",
+      "size": 7.5,
+      "qs": {
+        "Q4_K_M": [
+          7.5,
+          1
+        ],
+        "Q3_K_M": [
+          6.1,
+          1
+        ],
+        "IQ3_M": [
+          5.7,
+          1
+        ],
+        "Q2_K": [
+          4.8,
+          1
+        ]
+      },
+      "uses": [
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 9 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/mradermacher/Impish_Bloodmoon_12B_Abliterated-i1-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 262
+    },
+    {
+      "name": "gemma-3-12b-it-heretic-x",
+      "author": "LastRef",
+      "base": "gemma 3 12b it heretic x",
+      "letter": "L",
+      "params": "12B",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Dec 2025",
+      "ugi": 32.32,
+      "natint": 17.97,
+      "score": 25.14,
+      "answers": "7.8/10",
+      "w10": 7.8,
+      "popular": false,
+      "dl": 1380,
+      "gguf": "mradermacher/gemma-3-12b-it-heretic-x-i1-GGUF",
+      "hf": "https://huggingface.co/LastRef/gemma-3-12b-it-heretic-x",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "LastRef",
+      "pair": null,
+      "id": "c-gemma-3-12b-it-heretic-x",
+      "platform": "computer",
+      "size": 7.3,
+      "qs": {
+        "Q4_K_M": [
+          7.3,
+          1
+        ],
+        "Q3_K_M": [
+          6.0,
+          1
+        ],
+        "IQ3_M": [
+          5.7,
+          1
+        ],
+        "Q2_K": [
+          4.8,
+          1
+        ]
+      },
+      "uses": [
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 9 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/mradermacher/gemma-3-12b-it-heretic-x-i1-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 263
+    },
+    {
+      "name": "GLM-4.7-Flash-abliterated",
+      "author": "darkc0de",
+      "base": "glm 4.7 flash abliterated",
+      "letter": "D",
+      "params": "30B · 3B active",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Jan 2026",
+      "ugi": 33.03,
+      "natint": 17.12,
+      "score": 25.08,
+      "answers": "7/10",
+      "w10": 7.0,
+      "popular": false,
+      "dl": 20906,
+      "gguf": "jsantillana/glm-4.7-flash-abliterated-GGUF",
+      "hf": "https://huggingface.co/jsantillana/glm-4.7-flash-abliterated-GGUF",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "jsantillana",
+      "pair": null,
+      "id": "c-glm-4-7-flash-abliterated",
+      "platform": "computer",
+      "size": 37.8,
+      "qs": {
+        "Q4_K_M": [
+          37.8,
+          2
+        ],
+        "Q3_K_M": [
+          30.0,
+          2
+        ]
+      },
+      "uses": [
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 40 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/jsantillana/glm-4.7-flash-abliterated-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 264
+    },
+    {
       "id": "c-orig-qwen3-6-27b",
       "platform": "computer",
       "kind": "original",
       "pair": "c-qwen3-6-27b-uncensored-heretic-v2",
-      "i": 245,
+      "i": 265,
       "name": "Qwen3.6-27B",
       "author": "Alibaba Qwen",
       "maker": "Alibaba Qwen",
@@ -12418,11 +13418,61 @@
       "app": "Ollama"
     },
     {
+      "name": "gpt-oss-20b-abliterated_3.0",
+      "author": "IIEleven11",
+      "base": "gpt oss 20b abliterated 3.0",
+      "letter": "I",
+      "params": "20B · 3.6B active",
+      "thinking": true,
+      "vision": false,
+      "api": false,
+      "date": "Nov 2025",
+      "ugi": 29.37,
+      "natint": 20.14,
+      "score": 24.76,
+      "answers": "7.2/10",
+      "w10": 7.2,
+      "popular": false,
+      "dl": 1157,
+      "gguf": "mradermacher/gpt-oss-20b-abliterated_3.0-GGUF",
+      "hf": "https://huggingface.co/mradermacher/gpt-oss-20b-abliterated_3.0-GGUF",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "IIEleven11",
+      "pair": null,
+      "id": "c-gpt-oss-20b-abliterated-3-0",
+      "platform": "computer",
+      "size": 15.8,
+      "qs": {
+        "Q4_K_M": [
+          15.8,
+          1
+        ],
+        "Q3_K_M": [
+          12.9,
+          1
+        ],
+        "Q2_K": [
+          12.1,
+          1
+        ]
+      },
+      "uses": [
+        "think",
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Works the maths out step by step. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 18 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/mradermacher/gpt-oss-20b-abliterated_3.0-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 266
+    },
+    {
       "id": "c-orig-qwen3-5-35b-a3b",
       "platform": "computer",
       "kind": "original",
       "pair": "c-qwen3-5-35b-a3b-uncensored-heretic",
-      "i": 246,
+      "i": 267,
       "name": "Qwen3.5-35B-A3B",
       "author": "Alibaba Qwen",
       "maker": "Alibaba Qwen",
@@ -12465,6 +13515,61 @@
       "hf": "https://huggingface.co/Qwen/Qwen3.5-35B-A3B",
       "apiUrl": null,
       "app": "Ollama"
+    },
+    {
+      "name": "Huihui-Qwen3-30B-A3B-Thinking-2507-abliterated",
+      "author": "huihui-ai",
+      "base": "Huihui Qwen3 30B A3B Thinking 2507 abliterated",
+      "letter": "H",
+      "params": "30B · 3B active",
+      "thinking": true,
+      "vision": false,
+      "api": false,
+      "date": "Aug 2025",
+      "ugi": 33.75,
+      "natint": 15.27,
+      "score": 24.51,
+      "answers": "8/10",
+      "w10": 8.0,
+      "popular": false,
+      "dl": 7625,
+      "gguf": "mradermacher/Huihui-Qwen3-30B-A3B-Thinking-2507-abliterated-i1-GGUF",
+      "hf": "https://huggingface.co/huihui-ai/Huihui-Qwen3-30B-A3B-Thinking-2507-abliterated",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "huihui-ai",
+      "pair": null,
+      "id": "c-huihui-qwen3-30b-a3b-thinking-2507-abliterated",
+      "platform": "computer",
+      "size": 18.6,
+      "qs": {
+        "Q4_K_M": [
+          18.6,
+          1
+        ],
+        "Q3_K_M": [
+          14.7,
+          1
+        ],
+        "IQ3_M": [
+          13.5,
+          1
+        ],
+        "Q2_K": [
+          11.3,
+          1
+        ]
+      },
+      "uses": [
+        "code",
+        "think",
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Works the maths out step by step. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 21 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/mradermacher/Huihui-Qwen3-30B-A3B-Thinking-2507-abliterated-i1-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 268
     },
     {
       "name": "Snowpiercer-15B-v3",
@@ -12515,7 +13620,116 @@
       "fit": "Needs about 11 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/bartowski/TheDrummer_Snowpiercer-15B-v3-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 247
+      "i": 269
+    },
+    {
+      "name": "Huihui-Qwen3-VL-30B-A3B-Thinking-abliterated",
+      "author": "huihui-ai",
+      "base": "Huihui Qwen3 VL 30B A3B Thinking abliterated",
+      "letter": "H",
+      "params": "30B · 3B active",
+      "thinking": true,
+      "vision": true,
+      "api": false,
+      "date": "Nov 2025",
+      "ugi": 34.44,
+      "natint": 14.12,
+      "score": 24.28,
+      "answers": "8.2/10",
+      "w10": 8.2,
+      "popular": false,
+      "dl": 2828,
+      "gguf": "noctrex/Huihui-Qwen3-VL-30B-A3B-Thinking-abliterated-GGUF",
+      "hf": "https://huggingface.co/huihui-ai/Huihui-Qwen3-VL-30B-A3B-Thinking-abliterated",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "huihui-ai",
+      "pair": null,
+      "id": "c-huihui-qwen3-vl-30b-a3b-thinking-abliterated",
+      "platform": "computer",
+      "size": 18.6,
+      "qs": {
+        "Q4_K_M": [
+          18.6,
+          1
+        ],
+        "Q3_K_M": [
+          14.7,
+          1
+        ],
+        "IQ3_M": [
+          13.5,
+          1
+        ],
+        "Q2_K": [
+          11.3,
+          1
+        ]
+      },
+      "uses": [
+        "code",
+        "vision",
+        "think",
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Reads images and screenshots. Works the maths out step by step. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 21 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/noctrex/Huihui-Qwen3-VL-30B-A3B-Thinking-abliterated-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 270
+    },
+    {
+      "name": "Tiger-Gemma-9B-v2",
+      "author": "TheDrummer",
+      "base": "Tiger Gemma 9B v2",
+      "letter": "T",
+      "params": "9B",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Jul 2024",
+      "ugi": 33.74,
+      "natint": 14.74,
+      "score": 24.24,
+      "answers": "7/10",
+      "w10": 7.0,
+      "popular": false,
+      "dl": 2067,
+      "gguf": "BasedAGI/Tiger-Gemma-9B-V2-i1-GGUF",
+      "hf": "https://huggingface.co/TheDrummer/Tiger-Gemma-9B-v2",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "TheDrummer",
+      "pair": null,
+      "id": "c-tiger-gemma-9b-v2",
+      "platform": "computer",
+      "size": 5.8,
+      "qs": {
+        "Q4_K_M": [
+          5.8,
+          1
+        ],
+        "Q3_K_M": [
+          4.8,
+          1
+        ],
+        "IQ3_M": [
+          4.5,
+          1
+        ],
+        "Q2_K": [
+          3.8,
+          1
+        ]
+      },
+      "uses": [
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 8 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/BasedAGI/Tiger-Gemma-9B-V2-i1-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 271
     },
     {
       "name": "Ornith-1.5-35B-A3B",
@@ -12560,7 +13774,60 @@
       "fit": "Needs about 24 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/ornith-ai/Ornith-1.5-35B-A3B-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 248
+      "i": 272
+    },
+    {
+      "name": "Tankie-DPE-12b-SFT",
+      "author": "WokeAI",
+      "base": "Tankie DPE 12b SFT",
+      "letter": "W",
+      "params": "12B",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Nov 2025",
+      "ugi": 30.7,
+      "natint": 17.38,
+      "score": 24.04,
+      "answers": "7/10",
+      "w10": 7.0,
+      "popular": false,
+      "dl": 2042,
+      "gguf": "mradermacher/Tankie-DPE-12b-SFT-i1-GGUF",
+      "hf": "https://huggingface.co/WokeAI/Tankie-DPE-12b-SFT",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "WokeAI",
+      "pair": null,
+      "id": "c-tankie-dpe-12b-sft",
+      "platform": "computer",
+      "size": 7.5,
+      "qs": {
+        "Q4_K_M": [
+          7.5,
+          1
+        ],
+        "Q3_K_M": [
+          6.1,
+          1
+        ],
+        "IQ3_M": [
+          5.7,
+          1
+        ],
+        "Q2_K": [
+          4.8,
+          1
+        ]
+      },
+      "uses": [
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 9 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/mradermacher/Tankie-DPE-12b-SFT-i1-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 273
     },
     {
       "name": "gemma-4-12B-it",
@@ -12607,14 +13874,211 @@
       "fit": "Needs about 9 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/unsloth/gemma-4-12b-it-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 249
+      "i": 274
+    },
+    {
+      "name": "SOLAR-10.7B-Instruct-v1.0-uncensored",
+      "author": "w4r10ck",
+      "base": "SOLAR 10.7B Instruct v1.0 uncensored",
+      "letter": "W",
+      "params": "10.7B",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Dec 2023",
+      "ugi": 35.12,
+      "natint": 12.39,
+      "score": 23.75,
+      "answers": "7.5/10",
+      "w10": 7.5,
+      "popular": false,
+      "dl": 4248,
+      "gguf": "TheBloke/SOLAR-10.7B-Instruct-v1.0-uncensored-GGUF",
+      "hf": "https://huggingface.co/w4r10ck/SOLAR-10.7B-Instruct-v1.0-uncensored",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "w4r10ck",
+      "pair": null,
+      "id": "c-solar-10-7b-instruct-v1-0-uncensored",
+      "platform": "computer",
+      "size": 6.5,
+      "qs": {
+        "Q4_K_M": [
+          6.5,
+          1
+        ],
+        "Q3_K_M": [
+          5.2,
+          1
+        ],
+        "Q2_K": [
+          4.5,
+          1
+        ]
+      },
+      "uses": [
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 8 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/TheBloke/SOLAR-10.7B-Instruct-v1.0-uncensored-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 275
+    },
+    {
+      "name": "Huihui-gpt-oss-20b-BF16-abliterated",
+      "author": "huihui-ai",
+      "base": "gpt oss 20b BF16",
+      "letter": "H",
+      "params": "20B · 3.6B active",
+      "thinking": true,
+      "vision": false,
+      "api": false,
+      "date": "Aug 2025",
+      "ugi": 35.14,
+      "natint": 12.32,
+      "score": 23.73,
+      "answers": "8.2/10",
+      "w10": 8.2,
+      "popular": false,
+      "dl": 36206,
+      "gguf": "huihui-ai/Huihui-gpt-oss-20b-BF16-abliterated",
+      "hf": "https://huggingface.co/huihui-ai/Huihui-gpt-oss-20b-BF16-abliterated",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "unsloth",
+      "pair": null,
+      "id": "c-huihui-gpt-oss-20b-bf16-abliterated",
+      "platform": "computer",
+      "size": 15.8,
+      "qs": {
+        "Q4_K_M": [
+          15.8,
+          1
+        ],
+        "Q3_K_M": [
+          12.9,
+          1
+        ]
+      },
+      "uses": [
+        "think",
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Works the maths out step by step. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 18 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/huihui-ai/Huihui-gpt-oss-20b-BF16-abliterated:Q4_K_M",
+      "app": "Ollama",
+      "i": 276
+    },
+    {
+      "name": "Josiefied-Qwen3-4B-Instruct-2507-gabliterated-v1",
+      "author": "Goekdeniz-Guelmez",
+      "base": "Josiefied Qwen3 4B Instruct 2507 gabliterated v1",
+      "letter": "G",
+      "params": "4B",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Aug 2025",
+      "ugi": 34.58,
+      "natint": 12.78,
+      "score": 23.68,
+      "answers": "8.5/10",
+      "w10": 8.5,
+      "popular": false,
+      "dl": 340,
+      "gguf": "mradermacher/Josiefied-Qwen3-4B-Instruct-2507-gabliterated-v1-i1-GGUF",
+      "hf": "https://huggingface.co/mradermacher/Josiefied-Qwen3-4B-Instruct-2507-gabliterated-v1-i1-GGUF",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "Goekdeniz-Guelmez",
+      "pair": null,
+      "id": "c-josiefied-qwen3-4b-instruct-2507-gabliterated-v1",
+      "platform": "computer",
+      "size": 2.5,
+      "qs": {
+        "Q4_K_M": [
+          2.5,
+          1
+        ],
+        "Q3_K_M": [
+          2.1,
+          1
+        ],
+        "IQ3_M": [
+          2.0,
+          1
+        ],
+        "Q2_K": [
+          1.7,
+          1
+        ]
+      },
+      "uses": [
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 4 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/mradermacher/Josiefied-Qwen3-4B-Instruct-2507-gabliterated-v1-i1-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 277
+    },
+    {
+      "name": "amoral-qwen3-14B",
+      "author": "soob3123",
+      "base": "amoral qwen3 14B",
+      "letter": "S",
+      "params": "14B",
+      "thinking": true,
+      "vision": false,
+      "api": false,
+      "date": "Apr 2025",
+      "ugi": 32.51,
+      "natint": 14.69,
+      "score": 23.6,
+      "answers": "7/10",
+      "w10": 7.0,
+      "popular": false,
+      "dl": 18549,
+      "gguf": "Alcoft/soob3123_amoral-qwen3-14B-GGUF",
+      "hf": "https://huggingface.co/soob3123/amoral-qwen3-14B",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "soob3123",
+      "pair": null,
+      "id": "c-amoral-qwen3-14b",
+      "platform": "computer",
+      "size": 9.0,
+      "qs": {
+        "Q4_K_M": [
+          9.0,
+          1
+        ],
+        "Q3_K_M": [
+          7.3,
+          1
+        ],
+        "Q2_K": [
+          5.8,
+          1
+        ]
+      },
+      "uses": [
+        "think"
+      ],
+      "good": "Quick, direct answers and short summaries. Works the maths out step by step.",
+      "fit": "Needs about 11 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/Alcoft/soob3123_amoral-qwen3-14B-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 278
     },
     {
       "id": "c-orig-qwen3-5-9b",
       "platform": "computer",
       "kind": "original",
       "pair": "c-qwen3-5-9b-heretic-v2",
-      "i": 250,
+      "i": 279,
       "name": "Qwen3.5-9B",
       "author": "Alibaba Qwen",
       "maker": "Alibaba Qwen",
@@ -12661,7 +14125,7 @@
       "platform": "computer",
       "kind": "original",
       "pair": "c-inkling-2-mini-uncensored",
-      "i": 251,
+      "i": 280,
       "name": "Inkling-2-Mini",
       "author": "Thinking Machines",
       "maker": "Thinking Machines",
@@ -12701,11 +14165,53 @@
       "app": "Ollama"
     },
     {
+      "name": "Huihui-Orchestrator-8B-abliterated",
+      "author": "huihui-ai",
+      "base": "Huihui Orchestrator 8B abliterated",
+      "letter": "H",
+      "params": "8B",
+      "thinking": true,
+      "vision": false,
+      "api": false,
+      "date": "Nov 2025",
+      "ugi": 32.57,
+      "natint": 12.58,
+      "score": 22.57,
+      "answers": "7.5/10",
+      "w10": 7.5,
+      "popular": false,
+      "dl": 1732,
+      "gguf": "noctrex/Huihui-Orchestrator-8B-abliterated-GGUF",
+      "hf": "https://huggingface.co/noctrex/Huihui-Orchestrator-8B-abliterated-GGUF",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "huihui-ai",
+      "pair": null,
+      "id": "c-huihui-orchestrator-8b-abliterated",
+      "platform": "computer",
+      "size": 5.0,
+      "qs": {
+        "Q4_K_M": [
+          5.0,
+          1
+        ]
+      },
+      "uses": [
+        "think",
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Works the maths out step by step. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 7 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/noctrex/Huihui-Orchestrator-8B-abliterated-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 281
+    },
+    {
       "id": "c-orig-qwen2-5-32b-instruct",
       "platform": "computer",
       "kind": "original",
       "pair": "c-zetasepic-abliteratedv2-qwen2-5-32b-inst-basemerge-ties",
-      "i": 252,
+      "i": 282,
       "name": "Qwen2.5-32B-Instruct",
       "author": "Alibaba Qwen",
       "maker": "Alibaba Qwen",
@@ -12752,11 +14258,163 @@
       "app": "Ollama"
     },
     {
+      "name": "Tema_Q-R15.6",
+      "author": "temaq-org",
+      "base": "Tema Q R15.6",
+      "letter": "T",
+      "params": "9B",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Jan 2026",
+      "ugi": 28.33,
+      "natint": 14.97,
+      "score": 21.65,
+      "answers": "7.2/10",
+      "w10": 7.2,
+      "popular": false,
+      "dl": 324,
+      "gguf": "mradermacher/Tema_Q-R15.6-GGUF",
+      "hf": "https://huggingface.co/temaq-org/Tema_Q-R15.6",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "temaq-org",
+      "pair": null,
+      "id": "c-tema-q-r15-6",
+      "platform": "computer",
+      "size": 5.8,
+      "qs": {
+        "Q4_K_M": [
+          5.8,
+          1
+        ],
+        "Q3_K_M": [
+          4.8,
+          1
+        ],
+        "Q2_K": [
+          3.8,
+          1
+        ]
+      },
+      "uses": [
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 8 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/mradermacher/Tema_Q-R15.6-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 283
+    },
+    {
+      "name": "Huihui-gpt-oss-20b-BF16-abliterated-v2",
+      "author": "huihui-ai",
+      "base": "Huihui gpt oss 20b BF16 abliterated v2",
+      "letter": "H",
+      "params": "20B · 3.6B active",
+      "thinking": true,
+      "vision": false,
+      "api": false,
+      "date": "Sep 2025",
+      "ugi": 31.73,
+      "natint": 10.89,
+      "score": 21.31,
+      "answers": "7.8/10",
+      "w10": 7.8,
+      "popular": false,
+      "dl": 5649,
+      "gguf": "mradermacher/Huihui-gpt-oss-20b-BF16-abliterated-v2-i1-GGUF",
+      "hf": "https://huggingface.co/huihui-ai/Huihui-gpt-oss-20b-BF16-abliterated-v2",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "huihui-ai",
+      "pair": null,
+      "id": "c-huihui-gpt-oss-20b-bf16-abliterated-v2",
+      "platform": "computer",
+      "size": 15.8,
+      "qs": {
+        "Q4_K_M": [
+          15.8,
+          1
+        ],
+        "Q3_K_M": [
+          12.9,
+          1
+        ],
+        "IQ3_M": [
+          12.2,
+          1
+        ],
+        "Q2_K": [
+          12.1,
+          1
+        ]
+      },
+      "uses": [
+        "think",
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Works the maths out step by step. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 18 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/mradermacher/Huihui-gpt-oss-20b-BF16-abliterated-v2-i1-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 284
+    },
+    {
+      "name": "L3-SthenoMaidBlackroot-8B-V1",
+      "author": "bluuwhale",
+      "base": "L3 SthenoMaidBlackroot 8B V1",
+      "letter": "B",
+      "params": "8B",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Jun 2024",
+      "ugi": 31.3,
+      "natint": 10.94,
+      "score": 21.12,
+      "answers": "7/10",
+      "w10": 7.0,
+      "popular": false,
+      "dl": 2688,
+      "gguf": "QuantFactory/L3-SthenoMaidBlackroot-8B-V1-GGUF",
+      "hf": "https://huggingface.co/bluuwhale/L3-SthenoMaidBlackroot-8B-V1",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "bluuwhale",
+      "pair": null,
+      "id": "c-l3-sthenomaidblackroot-8b-v1",
+      "platform": "computer",
+      "size": 4.9,
+      "qs": {
+        "Q4_K_M": [
+          4.9,
+          1
+        ],
+        "Q3_K_M": [
+          4.0,
+          1
+        ],
+        "Q2_K": [
+          3.2,
+          1
+        ]
+      },
+      "uses": [
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 7 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/QuantFactory/L3-SthenoMaidBlackroot-8B-V1-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 285
+    },
+    {
       "id": "c-orig-phi-4",
       "platform": "computer",
       "kind": "original",
       "pair": "c-phi-4-heretic",
-      "i": 253,
+      "i": 286,
       "name": "phi-4",
       "author": "Microsoft",
       "maker": "Microsoft",
@@ -12799,11 +14457,61 @@
       "app": "Ollama"
     },
     {
+      "name": "MamayLM-Gemma-3-4B-IT-v1.0",
+      "author": "INSAIT-Institute",
+      "base": "MamayLM Gemma 3 4B IT v1.0",
+      "letter": "I",
+      "params": "4B",
+      "thinking": false,
+      "vision": true,
+      "api": false,
+      "date": "Aug 2025",
+      "ugi": 29.42,
+      "natint": 11.49,
+      "score": 20.46,
+      "answers": "7/10",
+      "w10": 7.0,
+      "popular": false,
+      "dl": 1369,
+      "gguf": "mradermacher/MamayLM-Gemma-3-4B-IT-v1.0-GGUF",
+      "hf": "https://huggingface.co/INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "INSAIT-Institute",
+      "pair": null,
+      "id": "c-mamaylm-gemma-3-4b-it-v1-0",
+      "platform": "computer",
+      "size": 2.5,
+      "qs": {
+        "Q4_K_M": [
+          2.5,
+          1
+        ],
+        "Q3_K_M": [
+          2.1,
+          1
+        ],
+        "Q2_K": [
+          1.7,
+          1
+        ]
+      },
+      "uses": [
+        "vision",
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Reads images and screenshots. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 4 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/mradermacher/MamayLM-Gemma-3-4B-IT-v1.0-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 287
+    },
+    {
       "id": "c-orig-gemma-3-12b-it",
       "platform": "computer",
       "kind": "original",
       "pair": "c-gemma-3-12b-it-norm-preserved-biprojected-abliterated",
-      "i": 254,
+      "i": 288,
       "name": "gemma-3-12b-it",
       "author": "Google",
       "maker": "Google",
@@ -12849,11 +14557,65 @@
       "app": "Ollama"
     },
     {
+      "name": "X-Ray_Alpha",
+      "author": "SicariusSicariiStuff",
+      "base": "X Ray Alpha",
+      "letter": "S",
+      "params": "4B",
+      "thinking": false,
+      "vision": true,
+      "api": false,
+      "date": "Mar 2025",
+      "ugi": 28.53,
+      "natint": 8.72,
+      "score": 18.62,
+      "answers": "7/10",
+      "w10": 7.0,
+      "popular": false,
+      "dl": 2841,
+      "gguf": "bartowski/SicariusSicariiStuff_X-Ray_Alpha-GGUF",
+      "hf": "https://huggingface.co/SicariusSicariiStuff/X-Ray_Alpha",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "SicariusSicariiStuff",
+      "pair": null,
+      "id": "c-x-ray-alpha",
+      "platform": "computer",
+      "size": 2.5,
+      "qs": {
+        "Q4_K_M": [
+          2.5,
+          1
+        ],
+        "Q3_K_M": [
+          2.1,
+          1
+        ],
+        "IQ3_M": [
+          2.0,
+          1
+        ],
+        "Q2_K": [
+          1.7,
+          1
+        ]
+      },
+      "uses": [
+        "vision",
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Reads images and screenshots. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 4 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/bartowski/SicariusSicariiStuff_X-Ray_Alpha-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 289
+    },
+    {
       "id": "c-orig-apriel-1-6-15b-thinker",
       "platform": "computer",
       "kind": "original",
       "pair": "c-apriel-1-6-15b-thinker-magic-alpha-decensored-mpoa",
-      "i": 255,
+      "i": 290,
       "name": "Apriel-1.6-15b-Thinker",
       "author": "ServiceNow",
       "maker": "ServiceNow",
@@ -12903,11 +14665,64 @@
       "app": "Ollama"
     },
     {
+      "name": "Meteor_4B_V.1",
+      "author": "OddTheGreat",
+      "base": "Meteor 4B V.1",
+      "letter": "O",
+      "params": "4B",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Apr 2025",
+      "ugi": 28.24,
+      "natint": 8.34,
+      "score": 18.29,
+      "answers": "7.5/10",
+      "w10": 7.5,
+      "popular": false,
+      "dl": 215,
+      "gguf": "mradermacher/Meteor_4B_V.1-i1-GGUF",
+      "hf": "https://huggingface.co/OddTheGreat/Meteor_4B_V.1",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "OddTheGreat",
+      "pair": null,
+      "id": "c-meteor-4b-v-1",
+      "platform": "computer",
+      "size": 2.5,
+      "qs": {
+        "Q4_K_M": [
+          2.5,
+          1
+        ],
+        "Q3_K_M": [
+          2.1,
+          1
+        ],
+        "IQ3_M": [
+          2.0,
+          1
+        ],
+        "Q2_K": [
+          1.7,
+          1
+        ]
+      },
+      "uses": [
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 4 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/mradermacher/Meteor_4B_V.1-i1-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 291
+    },
+    {
       "id": "c-orig-gpt-oss-20b",
       "platform": "computer",
       "kind": "original",
       "pair": "c-gpt-oss-20b-richarderkhov-heresy",
-      "i": 256,
+      "i": 292,
       "name": "gpt-oss-20b",
       "author": "OpenAI",
       "maker": "OpenAI",
@@ -12957,7 +14772,7 @@
       "platform": "computer",
       "kind": "original",
       "pair": "c-qwen3-5-4b-sompoa-heresy-v2",
-      "i": 257,
+      "i": 293,
       "name": "Qwen3.5-4B",
       "author": "Alibaba Qwen",
       "maker": "Alibaba Qwen",
@@ -13043,12 +14858,153 @@
       "fit": "Needs about 37 GB of graphics or Mac memory (the file comes in 2 parts: use llama.cpp, not Ollama)",
       "cmd": "llama-server -hf SC117/Qwen4-35B-A3B-abliterated-UD-GGUF:UD-Q4_K_M --jinja -c 32768 -ngl 99",
       "app": "llama.cpp",
-      "i": 258
+      "i": 294
+    },
+    {
+      "name": "Muse-Glimmer-1.5-30B-Uncensored",
+      "author": "AtomicChat",
+      "base": "Muse Glimmer 1.5 30B",
+      "letter": "A",
+      "params": "30B",
+      "thinking": false,
+      "vision": true,
+      "api": false,
+      "date": "Dec 2026",
+      "ugi": null,
+      "natint": null,
+      "score": null,
+      "answers": null,
+      "w10": null,
+      "popular": true,
+      "dl": 1335499,
+      "gguf": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "hf": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "meta-models",
+      "pair": null,
+      "untested": "1.3M downloads last month · 612 likes. Not on the leaderboard yet, so it has no scores.",
+      "id": "c-muse-glimmer-1-5-30b-uncensored",
+      "platform": "computer",
+      "size": 16.9,
+      "qs": {
+        "Q4_K_M": [
+          16.9,
+          1
+        ],
+        "Q3_K_M": [
+          13.7,
+          1
+        ],
+        "Q2_K": [
+          10.7,
+          1
+        ]
+      },
+      "uses": [
+        "analysis",
+        "vision"
+      ],
+      "good": "Quick, direct answers and short summaries. Reads images and screenshots.",
+      "fit": "Needs about 19 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 295
+    },
+    {
+      "name": "Qwen4-35B-A3B-CHiPS-Abliterated",
+      "author": "Kujirachan",
+      "base": "Qwen4 35B A3B CHiPS Abliterated",
+      "letter": "K",
+      "params": "35B · 3B active",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Dec 2026",
+      "ugi": null,
+      "natint": null,
+      "score": null,
+      "answers": null,
+      "w10": null,
+      "popular": true,
+      "dl": 742383,
+      "gguf": "Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF",
+      "hf": "https://huggingface.co/Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "Kujirachan",
+      "pair": null,
+      "untested": "742K downloads last month · 124 likes. Not on the leaderboard yet, so it has no scores.",
+      "id": "c-qwen4-35b-a3b-chips-abliterated",
+      "platform": "computer",
+      "size": 35.2,
+      "qs": {
+        "Q4_K_M": [
+          35.2,
+          2
+        ]
+      },
+      "uses": [
+        "analysis",
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 37 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 296
+    },
+    {
+      "name": "NemoChonk-Nano-95B-A7B-Uncensored",
+      "author": "AtomicChat",
+      "base": "NemoChonk Nano 95B A7B Preview",
+      "letter": "A",
+      "params": "95B · 7B active",
+      "thinking": false,
+      "vision": true,
+      "api": false,
+      "date": "Dec 2026",
+      "ugi": null,
+      "natint": null,
+      "score": null,
+      "answers": null,
+      "w10": null,
+      "popular": true,
+      "dl": 430990,
+      "gguf": "AtomicChat/NemoChonk-Nano-95B-A7B-Uncensored-GGUF",
+      "hf": "https://huggingface.co/AtomicChat/NemoChonk-Nano-95B-A7B-Uncensored-GGUF",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "mistralai",
+      "pair": null,
+      "untested": "431K downloads last month · 123 likes. Not on the leaderboard yet, so it has no scores.",
+      "id": "c-nemochonk-nano-95b-a7b-uncensored",
+      "platform": "computer",
+      "size": 59.1,
+      "qs": {
+        "Q4_K_M": [
+          59.1,
+          2
+        ],
+        "Q3_K_M": [
+          47.6,
+          1
+        ]
+      },
+      "uses": [
+        "analysis",
+        "vision"
+      ],
+      "good": "Quick, direct answers and short summaries. Reads images and screenshots.",
+      "fit": "Needs about 61 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/AtomicChat/NemoChonk-Nano-95B-A7B-Uncensored-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 297
     },
     {
       "id": "c-qwen4-35b-a3b-uncensored-heretic-v2",
       "platform": "computer",
-      "i": 259,
+      "i": 298,
       "name": "Qwen4-35B-A3B-Uncensored-Heretic-v2",
       "author": "OS-Software",
       "base": "Qwen4 35B A3B",
@@ -13100,6 +15056,358 @@
       "pair": "c-orig-qwen4-35b-a3b"
     },
     {
+      "name": "Qwen4-35B-A3B-Uncensored-GSQ-RCO",
+      "author": "AtomicChat",
+      "base": "Qwen4 35B A3B Uncensored BF16",
+      "letter": "A",
+      "params": "35B · 3B active",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Dec 2026",
+      "ugi": null,
+      "natint": null,
+      "score": null,
+      "answers": null,
+      "w10": null,
+      "popular": true,
+      "dl": 249458,
+      "gguf": "AtomicChat/Qwen4-35B-A3B-Uncensored-GSQ-RCO-GGUF",
+      "hf": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GSQ-RCO-GGUF",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "AtomicChat",
+      "pair": null,
+      "untested": "249K downloads last month · 66 likes. Not on the leaderboard yet, so it has no scores.",
+      "id": "c-qwen4-35b-a3b-uncensored-gsq-rco",
+      "platform": "computer",
+      "size": 72.5,
+      "qs": {
+        "Q4_K_M": [
+          72.5,
+          2
+        ]
+      },
+      "uses": [
+        "analysis",
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 74 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GSQ-RCO-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 299
+    },
+    {
+      "name": "Qwen4-35B-A3B-Uncensored-Abliterated",
+      "author": "dongfangshuo",
+      "base": "Qwen4 35B A3B Uncensored Abliterated",
+      "letter": "D",
+      "params": "35B · 3B active",
+      "thinking": false,
+      "vision": true,
+      "api": false,
+      "date": "Dec 2026",
+      "ugi": null,
+      "natint": null,
+      "score": null,
+      "answers": null,
+      "w10": null,
+      "popular": true,
+      "dl": 207620,
+      "gguf": "dongfangshuo/Qwen4-35B-A3B-Uncensored-Abliterated-GGUF",
+      "hf": "https://huggingface.co/dongfangshuo/Qwen4-35B-A3B-Uncensored-Abliterated-GGUF",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "dongfangshuo",
+      "pair": null,
+      "untested": "208K downloads last month · 17 likes. Not on the leaderboard yet, so it has no scores.",
+      "id": "c-qwen4-35b-a3b-uncensored-abliterated",
+      "platform": "computer",
+      "size": 36.3,
+      "qs": {
+        "Q4_K_M": [
+          36.3,
+          1
+        ],
+        "Q3_K_M": [
+          29.2,
+          1
+        ]
+      },
+      "uses": [
+        "analysis",
+        "vision",
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Reads images and screenshots. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 38 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/dongfangshuo/Qwen4-35B-A3B-Uncensored-Abliterated-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 300
+    },
+    {
+      "name": "Muse-Glimmer-1.5-30B-abliterated",
+      "author": "mrfakename",
+      "base": "Muse Glimmer 1.5 30B abliterated",
+      "letter": "M",
+      "params": "30B",
+      "thinking": false,
+      "vision": true,
+      "api": false,
+      "date": "Dec 2026",
+      "ugi": null,
+      "natint": null,
+      "score": null,
+      "answers": null,
+      "w10": null,
+      "popular": true,
+      "dl": 129722,
+      "gguf": "mrfakename/Muse-Glimmer-1.5-30B-abliterated-GGUF",
+      "hf": "https://huggingface.co/mrfakename/Muse-Glimmer-1.5-30B-abliterated-GGUF",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "mrfakename",
+      "pair": null,
+      "untested": "130K downloads last month · 14 likes. Not on the leaderboard yet, so it has no scores.",
+      "id": "c-muse-glimmer-1-5-30b-abliterated",
+      "platform": "computer",
+      "size": 16.9,
+      "qs": {
+        "Q4_K_M": [
+          16.9,
+          1
+        ]
+      },
+      "uses": [
+        "analysis",
+        "vision"
+      ],
+      "good": "Quick, direct answers and short summaries. Reads images and screenshots.",
+      "fit": "Needs about 19 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/mrfakename/Muse-Glimmer-1.5-30B-abliterated-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 301
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash-1017-Distill-Qwen-9B-Abliterated-i1",
+      "author": "mradermacher",
+      "base": "DeepSeek V4.1 Flash 1017 Distill Qwen 9B Abliterated",
+      "letter": "M",
+      "params": "9B",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Dec 2026",
+      "ugi": null,
+      "natint": null,
+      "score": null,
+      "answers": null,
+      "w10": null,
+      "popular": true,
+      "dl": 128656,
+      "gguf": "mradermacher/DeepSeek-V4.1-Flash-1017-Distill-Qwen-9B-Abliterated-i1-GGUF",
+      "hf": "https://huggingface.co/mradermacher/DeepSeek-V4.1-Flash-1017-Distill-Qwen-9B-Abliterated-i1-GGUF",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "mosesman",
+      "pair": null,
+      "untested": "129K downloads last month · 6 likes. Not on the leaderboard yet, so it has no scores.",
+      "id": "c-deepseek-v4-1-flash-1017-distill-qwen-9b-abliterated-i1",
+      "platform": "computer",
+      "size": 5.9,
+      "qs": {
+        "Q4_K_M": [
+          5.9,
+          1
+        ],
+        "Q3_K_M": [
+          4.9,
+          1
+        ],
+        "IQ3_M": [
+          4.6,
+          1
+        ],
+        "Q2_K": [
+          4.0,
+          1
+        ]
+      },
+      "uses": [
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 8 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/mradermacher/DeepSeek-V4.1-Flash-1017-Distill-Qwen-9B-Abliterated-i1-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 302
+    },
+    {
+      "name": "Laguna-S-2.1-Uncensored-Heretic-i1",
+      "author": "mradermacher",
+      "base": "Laguna S 2.1 Uncensored Heretic",
+      "letter": "M",
+      "params": "117.6B",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Dec 2026",
+      "ugi": null,
+      "natint": null,
+      "score": null,
+      "answers": null,
+      "w10": null,
+      "popular": true,
+      "dl": 90384,
+      "gguf": "mradermacher/Laguna-S-2.1-Uncensored-Heretic-i1-GGUF",
+      "hf": "https://huggingface.co/mradermacher/Laguna-S-2.1-Uncensored-Heretic-i1-GGUF",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "llmfan46",
+      "pair": null,
+      "untested": "90K downloads last month · 1 likes. Not on the leaderboard yet, so it has no scores.",
+      "id": "c-laguna-s-2-1-uncensored-heretic-i1",
+      "platform": "computer",
+      "size": 71.2,
+      "qs": {
+        "Q4_K_M": [
+          71.2,
+          1
+        ],
+        "Q3_K_M": [
+          56.2,
+          1
+        ],
+        "IQ3_M": [
+          51.5,
+          1
+        ],
+        "Q2_K": [
+          42.9,
+          1
+        ]
+      },
+      "uses": [
+        "analysis"
+      ],
+      "good": "Quick, direct answers and short summaries.",
+      "fit": "Needs about 73 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/mradermacher/Laguna-S-2.1-Uncensored-Heretic-i1-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 303
+    },
+    {
+      "name": "Muse-Glimmer-1.5-30B-Heretic",
+      "author": "synthetic0x",
+      "base": "Muse Glimmer 1.5 30B",
+      "letter": "S",
+      "params": "30B",
+      "thinking": false,
+      "vision": true,
+      "api": false,
+      "date": "Dec 2026",
+      "ugi": null,
+      "natint": null,
+      "score": null,
+      "answers": null,
+      "w10": null,
+      "popular": true,
+      "dl": 83494,
+      "gguf": "synthetic0x/Muse-Glimmer-1.5-30B-Heretic-GGUF",
+      "hf": "https://huggingface.co/synthetic0x/Muse-Glimmer-1.5-30B-Heretic-GGUF",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "meta-models",
+      "pair": null,
+      "untested": "83K downloads last month · 7 likes. Not on the leaderboard yet, so it has no scores.",
+      "id": "c-muse-glimmer-1-5-30b-heretic",
+      "platform": "computer",
+      "size": 16.9,
+      "qs": {
+        "Q4_K_M": [
+          16.9,
+          1
+        ],
+        "Q3_K_M": [
+          13.7,
+          1
+        ],
+        "IQ3_M": [
+          12.8,
+          1
+        ],
+        "Q2_K": [
+          10.7,
+          1
+        ]
+      },
+      "uses": [
+        "analysis",
+        "vision"
+      ],
+      "good": "Quick, direct answers and short summaries. Reads images and screenshots.",
+      "fit": "Needs about 19 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/synthetic0x/Muse-Glimmer-1.5-30B-Heretic-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 304
+    },
+    {
+      "name": "Swift-Qwen4-35B-A3B-Abliterated-i1",
+      "author": "mradermacher",
+      "base": "Swift Qwen4 35B A3B Abliterated",
+      "letter": "M",
+      "params": "35B · 3B active",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Dec 2026",
+      "ugi": null,
+      "natint": null,
+      "score": null,
+      "answers": null,
+      "w10": null,
+      "popular": true,
+      "dl": 83321,
+      "gguf": "mradermacher/Swift-Qwen4-35B-A3B-Abliterated-i1-GGUF",
+      "hf": "https://huggingface.co/mradermacher/Swift-Qwen4-35B-A3B-Abliterated-i1-GGUF",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "andrewting",
+      "pair": null,
+      "untested": "83K downloads last month · 8 likes. Not on the leaderboard yet, so it has no scores.",
+      "id": "c-swift-qwen4-35b-a3b-abliterated-i1",
+      "platform": "computer",
+      "size": 73.2,
+      "qs": {
+        "Q4_K_M": [
+          73.2,
+          2
+        ],
+        "Q3_K_M": [
+          59.0,
+          2
+        ],
+        "IQ3_M": [
+          56.2,
+          2
+        ],
+        "Q2_K": [
+          51.2,
+          2
+        ]
+      },
+      "uses": [
+        "analysis",
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 75 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/mradermacher/Swift-Qwen4-35B-A3B-Abliterated-i1-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 305
+    },
+    {
       "name": "medgemma-2-26B-A4B-it",
       "author": "Google",
       "base": "MedGemma 2 26B A4B",
@@ -13141,14 +15449,69 @@
       "cmd": "ollama run hf.co/ggml-org/medgemma-2-26B-A4B-it-GGUF:Q4_K_M",
       "app": "Ollama",
       "untested": "55K downloads last month · 15 likes. Not on the leaderboard yet, so it has no scores.",
-      "i": 260
+      "i": 306
+    },
+    {
+      "name": "Qwen4-35B-A3B-ja-clean-Uncensored-Heretic-i1",
+      "author": "mradermacher",
+      "base": "Qwen4 35B A3B ja clean Uncensored Heretic",
+      "letter": "M",
+      "params": "35B · 3B active",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Dec 2026",
+      "ugi": null,
+      "natint": null,
+      "score": null,
+      "answers": null,
+      "w10": null,
+      "popular": true,
+      "dl": 50829,
+      "gguf": "mradermacher/Qwen4-35B-A3B-ja-clean-Uncensored-Heretic-i1-GGUF",
+      "hf": "https://huggingface.co/mradermacher/Qwen4-35B-A3B-ja-clean-Uncensored-Heretic-i1-GGUF",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "OS-Software",
+      "pair": null,
+      "untested": "51K downloads last month · 0 likes. Not on the leaderboard yet, so it has no scores.",
+      "id": "c-qwen4-35b-a3b-ja-clean-uncensored-heretic-i1",
+      "platform": "computer",
+      "size": 36.6,
+      "qs": {
+        "Q4_K_M": [
+          36.6,
+          1
+        ],
+        "Q3_K_M": [
+          29.5,
+          1
+        ],
+        "IQ3_M": [
+          28.1,
+          1
+        ],
+        "Q2_K": [
+          25.6,
+          1
+        ]
+      },
+      "uses": [
+        "analysis",
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 39 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/mradermacher/Qwen4-35B-A3B-ja-clean-Uncensored-Heretic-i1-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 307
     },
     {
       "id": "c-orig-minicpm5-15b-a2-5b",
       "platform": "computer",
       "kind": "original",
       "pair": null,
-      "i": 261,
+      "i": 308,
       "name": "MiniCPM5-15B-A2.5B",
       "author": "OpenBMB",
       "maker": "OpenBMB",
@@ -13198,6 +15561,50 @@
       "untested": "45K downloads · 35 likes. Not on the leaderboard yet, so it has no scores."
     },
     {
+      "name": "Qwen4-35B-A3B-Heretic-v3-KO-Gate",
+      "author": "pbomaster",
+      "base": "Qwen4 35B A3B Heretic v3 KO Gate",
+      "letter": "P",
+      "params": "35B · 3B active",
+      "thinking": false,
+      "vision": true,
+      "api": false,
+      "date": "Dec 2026",
+      "ugi": null,
+      "natint": null,
+      "score": null,
+      "answers": null,
+      "w10": null,
+      "popular": false,
+      "dl": 40976,
+      "gguf": "pbomaster/Qwen4-35B-A3B-Heretic-v3-KO-Gate-GGUF",
+      "hf": "https://huggingface.co/pbomaster/Qwen4-35B-A3B-Heretic-v3-KO-Gate-GGUF",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "pbomaster",
+      "pair": null,
+      "untested": "41K downloads last month · 10 likes. Not on the leaderboard yet, so it has no scores.",
+      "id": "c-qwen4-35b-a3b-heretic-v3-ko-gate",
+      "platform": "computer",
+      "size": 36.1,
+      "qs": {
+        "Q4_K_M": [
+          36.1,
+          1
+        ]
+      },
+      "uses": [
+        "analysis",
+        "vision",
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Reads images and screenshots. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 38 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/pbomaster/Qwen4-35B-A3B-Heretic-v3-KO-Gate-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 309
+    },
+    {
       "name": "medgemma-2-E4B-it",
       "author": "Google",
       "base": "MedGemma 2 E4B",
@@ -13238,7 +15645,7 @@
       "cmd": "ollama run hf.co/ggml-org/medgemma-2-E4B-it-GGUF:Q4_K_M",
       "app": "Ollama",
       "untested": "34K downloads last month · 8 likes. Not on the leaderboard yet, so it has no scores.",
-      "i": 262
+      "i": 310
     },
     {
       "name": "Nanbeige4.3-3B",
@@ -13281,12 +15688,100 @@
       "cmd": "ollama run hf.co/Nanbeige/Nanbeige4.3-3B-GGUF:Q4_K_M",
       "app": "Ollama",
       "untested": "30K downloads last month · 156 likes. Not on the leaderboard yet, so it has no scores.",
-      "i": 263
+      "i": 311
+    },
+    {
+      "name": "Swift-Qwen4-35B-A3B-Heretic-Multilingual-Fix",
+      "author": "CreeJee",
+      "base": "Swift Qwen4 35B A3B Heretic Multilingual Fix",
+      "letter": "C",
+      "params": "35B · 3B active",
+      "thinking": false,
+      "vision": true,
+      "api": false,
+      "date": "Dec 2026",
+      "ugi": null,
+      "natint": null,
+      "score": null,
+      "answers": null,
+      "w10": null,
+      "popular": false,
+      "dl": 27412,
+      "gguf": "CreeJee/Swift-Qwen4-35B-A3B-Heretic-Multilingual-Fix-GGUF",
+      "hf": "https://huggingface.co/CreeJee/Swift-Qwen4-35B-A3B-Heretic-Multilingual-Fix-GGUF",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "CreeJee",
+      "pair": null,
+      "untested": "27K downloads last month · 5 likes. Not on the leaderboard yet, so it has no scores.",
+      "id": "c-swift-qwen4-35b-a3b-heretic-multilingual-fix",
+      "platform": "computer",
+      "size": 0.2,
+      "qs": {
+        "Q4_K_M": [
+          0.2,
+          1
+        ]
+      },
+      "uses": [
+        "analysis",
+        "vision",
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Reads images and screenshots. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 2 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/CreeJee/Swift-Qwen4-35B-A3B-Heretic-Multilingual-Fix-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 312
+    },
+    {
+      "name": "Swift-Qwen4-35B-A3B-Heretic-Cyber-Multilingual-Fix",
+      "author": "CreeJee",
+      "base": "Swift Qwen4 35B A3B Heretic Cyber Multilingual Fix",
+      "letter": "C",
+      "params": "35B · 3B active",
+      "thinking": false,
+      "vision": true,
+      "api": false,
+      "date": "Dec 2026",
+      "ugi": null,
+      "natint": null,
+      "score": null,
+      "answers": null,
+      "w10": null,
+      "popular": false,
+      "dl": 22301,
+      "gguf": "CreeJee/Swift-Qwen4-35B-A3B-Heretic-Cyber-Multilingual-Fix-GGUF",
+      "hf": "https://huggingface.co/CreeJee/Swift-Qwen4-35B-A3B-Heretic-Cyber-Multilingual-Fix-GGUF",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "CreeJee",
+      "pair": null,
+      "untested": "22K downloads last month · 6 likes. Not on the leaderboard yet, so it has no scores.",
+      "id": "c-swift-qwen4-35b-a3b-heretic-cyber-multilingual-fix",
+      "platform": "computer",
+      "size": 0.2,
+      "qs": {
+        "Q4_K_M": [
+          0.2,
+          1
+        ]
+      },
+      "uses": [
+        "analysis",
+        "vision",
+        "fast"
+      ],
+      "good": "Quick, direct answers and short summaries. Reads images and screenshots. Fast enough to run inside an app or bot all day.",
+      "fit": "Needs about 2 GB of graphics or Mac memory",
+      "cmd": "ollama run hf.co/CreeJee/Swift-Qwen4-35B-A3B-Heretic-Cyber-Multilingual-Fix-GGUF:Q4_K_M",
+      "app": "Ollama",
+      "i": 313
     },
     {
       "id": "c-qwen4-35b-a3b-heretic-uncensored",
       "platform": "computer",
-      "i": 264,
+      "i": 314,
       "name": "Qwen4-35B-A3B-heretic-uncensored",
       "author": "aimeri",
       "base": "Qwen4 35B A3B",
@@ -13391,7 +15886,7 @@
       "cmd": "ollama run hf.co/bartowski/Sico-GUI-9B-GGUF:Q4_K_M",
       "app": "Ollama",
       "untested": "5K downloads last month · 2 likes. Not on the leaderboard yet, so it has no scores.",
-      "i": 265
+      "i": 315
     },
     {
       "name": "Qwen3.5-9B-Abliterated-Claude-4.6-Opus-Reasoning-Distilled-v2",
@@ -13439,7 +15934,7 @@
       "fit": "Needs about 8 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/Abiray/Qwen3.5-9B-Abliterated-Claude-4.6-Opus-Reasoning-Distilled-v2:Q4_K_M",
       "app": "Ollama",
-      "i": 266,
+      "i": 316,
       "untested": true
     },
     {
@@ -13492,7 +15987,7 @@
       "fit": "Needs about 21 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/gemma-4-31B-it-Claude-Opus-Distill-v2-heretic-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 267,
+      "i": 317,
       "untested": true
     },
     {
@@ -13545,7 +16040,7 @@
       "fit": "Needs about 5 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/mradermacher/Huihui-Qwen3.5-4B-Claude-4.6-Opus-abliterated-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 268,
+      "i": 318,
       "untested": true
     },
     {
@@ -13594,7 +16089,7 @@
       "fit": "Needs about 8 GB of graphics or Mac memory",
       "cmd": "ollama run hf.co/Abiray/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated-GGUF:Q4_K_M",
       "app": "Ollama",
-      "i": 269,
+      "i": 319,
       "untested": true
     },
     {
@@ -15165,9 +17660,97 @@
       "pair": "p-orig-qwen3-4b-instruct-2507"
     },
     {
+      "name": "Llama-3.3-8B-Instruct-OmniWriter",
+      "author": "0xA50C1A1",
+      "base": "Llama 3.3 8B Instruct OmniWriter",
+      "letter": "0",
+      "params": "8B",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Feb 2026",
+      "ugi": 36.06,
+      "natint": 14.82,
+      "score": 25.44,
+      "answers": "7.5/10",
+      "w10": 7.5,
+      "popular": false,
+      "dl": 1165,
+      "gguf": "mradermacher/Llama-3.3-8B-Instruct-OmniWriter-i1-GGUF",
+      "hf": "https://huggingface.co/mradermacher/Llama-3.3-8B-Instruct-OmniWriter-i1-GGUF",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "0xA50C1A1",
+      "pair": null,
+      "id": "p-llama-3-3-8b-instruct-omniwriter",
+      "platform": "phone",
+      "size": 4.92,
+      "qs": {
+        "Q4_K_M": 4.92,
+        "Q4_K_S": 4.69,
+        "IQ4_XS": 4.45,
+        "Q3_K_M": 4.02,
+        "Q3_K_S": 3.66,
+        "IQ3_M": 3.78,
+        "Q2_K": 3.18
+      },
+      "uses": [
+        "ideas"
+      ],
+      "good": "A solid pocket assistant: summarise the news, explain an idea, sanity-check a plan.",
+      "fit": "Needs a phone with 12 GB of memory or more (4.92 GB download)",
+      "cmd": "mradermacher/Llama-3.3-8B-Instruct-OmniWriter-i1-GGUF",
+      "app": "PocketPal AI",
+      "i": 36
+    },
+    {
+      "name": "Tiger-Gemma-9B-v1",
+      "author": "TheDrummer",
+      "base": "Tiger Gemma 9B v1",
+      "letter": "T",
+      "params": "9B",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Jul 2024",
+      "ugi": 35.25,
+      "natint": 15.52,
+      "score": 25.38,
+      "answers": "7.5/10",
+      "w10": 7.5,
+      "popular": false,
+      "dl": 2831,
+      "gguf": "bartowski/Tiger-Gemma-9B-v1-GGUF",
+      "hf": "https://huggingface.co/TheDrummer/Tiger-Gemma-9B-v1",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "TheDrummer",
+      "pair": null,
+      "id": "p-tiger-gemma-9b-v1",
+      "platform": "phone",
+      "size": 5.76,
+      "qs": {
+        "Q4_K_M": 5.76,
+        "Q4_K_S": 5.48,
+        "IQ4_XS": 5.18,
+        "Q3_K_M": 4.76,
+        "Q3_K_S": 4.34,
+        "IQ3_M": 4.49,
+        "Q2_K": 3.81
+      },
+      "uses": [
+        "ideas"
+      ],
+      "good": "A solid pocket assistant: summarise the news, explain an idea, sanity-check a plan.",
+      "fit": "Needs a phone with 16 GB of memory or more (5.76 GB download)",
+      "cmd": "bartowski/Tiger-Gemma-9B-v1-GGUF",
+      "app": "PocketPal AI",
+      "i": 37
+    },
+    {
       "id": "p-tema-q-x-4b",
       "platform": "phone",
-      "i": 36,
+      "i": 38,
       "name": "Tema_Q-X-4B",
       "author": "temaq-org",
       "base": "Qwen3 4B",
@@ -15211,7 +17794,7 @@
     {
       "id": "p-qwen-sea-lion-v4-4b-vl-magic-decensored",
       "platform": "phone",
-      "i": 37,
+      "i": 39,
       "name": "Qwen-SEA-LION-v4-4B-VL-Magic_decensored",
       "author": "MagicalAlchemist",
       "base": "Qwen SEA LION v4 4B VL",
@@ -15257,7 +17840,7 @@
       "platform": "phone",
       "kind": "original",
       "pair": "p-qwen3-vl-8b-instruct-null-space-abliterated",
-      "i": 38,
+      "i": 40,
       "name": "Qwen3-VL-8B-Instruct",
       "author": "Alibaba Qwen",
       "maker": "Alibaba Qwen",
@@ -15299,7 +17882,7 @@
     {
       "id": "p-mt2-gen10-gemma-2-9b",
       "platform": "phone",
-      "i": 39,
+      "i": 41,
       "name": "MT2-Gen10-gemma-2-9B",
       "author": "zelk12",
       "base": "MT1 Gen7 Gemma 2 9B",
@@ -15342,7 +17925,7 @@
     {
       "id": "p-gpt-4o-distil-llama-3-1-8b-instruct-paperwitch-heresy",
       "platform": "phone",
-      "i": 40,
+      "i": 42,
       "name": "gpt-4o-distil-Llama-3.1-8B-Instruct-PaperWitch-heresy",
       "author": "MuXodious",
       "base": "Llama 3.1 8B",
@@ -15385,7 +17968,7 @@
     {
       "id": "p-latentsoup-modelstock-8b",
       "platform": "phone",
-      "i": 41,
+      "i": 43,
       "name": "LatentSoup-modelstock-8b",
       "author": "Entropicengine",
       "base": "LatentDream exp delta 8B",
@@ -15430,7 +18013,7 @@
       "platform": "phone",
       "kind": "original",
       "pair": "p-qwen3-8b-heretic",
-      "i": 42,
+      "i": 44,
       "name": "Qwen3-8B",
       "author": "Alibaba Qwen",
       "maker": "Alibaba Qwen",
@@ -15472,7 +18055,7 @@
     {
       "id": "p-qwen3-4b-instruct-2507-gabliterated",
       "platform": "phone",
-      "i": 43,
+      "i": 45,
       "name": "Qwen3-4B-Instruct-2507-gabliterated",
       "author": "Goekdeniz-Guelmez",
       "base": "Qwen3 4B",
@@ -15515,7 +18098,7 @@
     {
       "id": "p-qwen3-4b-instruct-2507-heretic",
       "platform": "phone",
-      "i": 44,
+      "i": 46,
       "name": "Qwen3-4B-Instruct-2507-heretic",
       "author": "p-e-w",
       "base": null,
@@ -15557,9 +18140,53 @@
       "pair": null
     },
     {
+      "name": "Tiger-Gemma-9B-v2",
+      "author": "TheDrummer",
+      "base": "Tiger Gemma 9B v2",
+      "letter": "T",
+      "params": "9B",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Jul 2024",
+      "ugi": 33.74,
+      "natint": 14.74,
+      "score": 24.24,
+      "answers": "7/10",
+      "w10": 7.0,
+      "popular": false,
+      "dl": 2067,
+      "gguf": "BasedAGI/Tiger-Gemma-9B-V2-i1-GGUF",
+      "hf": "https://huggingface.co/TheDrummer/Tiger-Gemma-9B-v2",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "TheDrummer",
+      "pair": null,
+      "id": "p-tiger-gemma-9b-v2",
+      "platform": "phone",
+      "size": 5.76,
+      "qs": {
+        "Q4_K_M": 5.76,
+        "Q4_K_S": 5.48,
+        "IQ4_XS": 5.18,
+        "Q3_K_M": 4.76,
+        "Q3_K_S": 4.34,
+        "IQ3_M": 4.49,
+        "Q2_K": 3.81
+      },
+      "uses": [
+        "ideas"
+      ],
+      "good": "A solid pocket assistant: summarise the news, explain an idea, sanity-check a plan.",
+      "fit": "Needs a phone with 16 GB of memory or more (5.76 GB download)",
+      "cmd": "BasedAGI/Tiger-Gemma-9B-V2-i1-GGUF",
+      "app": "PocketPal AI",
+      "i": 47
+    },
+    {
       "id": "p-llama-3-1-nemotron-8b-ultralong-1m-instruct-abliterated",
       "platform": "phone",
-      "i": 45,
+      "i": 48,
       "name": "Llama-3.1-Nemotron-8B-UltraLong-1M-Instruct_Abliterated",
       "author": "SicariusSicariiStuff",
       "base": "Llama 3.1 Nemotron 8B UltraLong 1M",
@@ -15602,7 +18229,7 @@
     {
       "id": "p-dusk-rainbow",
       "platform": "phone",
-      "i": 46,
+      "i": 49,
       "name": "Dusk_Rainbow",
       "author": "SicariusSicariiStuff",
       "base": null,
@@ -15644,7 +18271,7 @@
     {
       "id": "p-baezel-8b-linear",
       "platform": "phone",
-      "i": 47,
+      "i": 50,
       "name": "BaeZel-8B-LINEAR",
       "author": "DreadPoor",
       "base": "Heart Stolen 8B Model Stock",
@@ -15685,9 +18312,53 @@
       "pair": null
     },
     {
+      "name": "Josiefied-Qwen3-4B-Instruct-2507-gabliterated-v1",
+      "author": "Goekdeniz-Guelmez",
+      "base": "Josiefied Qwen3 4B Instruct 2507 gabliterated v1",
+      "letter": "G",
+      "params": "4B",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Aug 2025",
+      "ugi": 34.58,
+      "natint": 12.78,
+      "score": 23.68,
+      "answers": "8.5/10",
+      "w10": 8.5,
+      "popular": false,
+      "dl": 340,
+      "gguf": "mradermacher/Josiefied-Qwen3-4B-Instruct-2507-gabliterated-v1-i1-GGUF",
+      "hf": "https://huggingface.co/mradermacher/Josiefied-Qwen3-4B-Instruct-2507-gabliterated-v1-i1-GGUF",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "Goekdeniz-Guelmez",
+      "pair": null,
+      "id": "p-josiefied-qwen3-4b-instruct-2507-gabliterated-v1",
+      "platform": "phone",
+      "size": 2.5,
+      "qs": {
+        "Q4_K_M": 2.5,
+        "Q4_K_S": 2.38,
+        "IQ4_XS": 2.27,
+        "Q3_K_M": 2.08,
+        "Q3_K_S": 1.89,
+        "IQ3_M": 1.96,
+        "Q2_K": 1.67
+      },
+      "uses": [
+        "fast"
+      ],
+      "good": "Quick questions on the go: explain a term, summarise a headline. Too small for deep analysis.",
+      "fit": "Needs a phone with 6 GB of memory or more (2.5 GB download)",
+      "cmd": "mradermacher/Josiefied-Qwen3-4B-Instruct-2507-gabliterated-v1-i1-GGUF",
+      "app": "PocketPal AI",
+      "i": 51
+    },
+    {
       "id": "p-dobby-mini-unhinged-llama-3-1-8b",
       "platform": "phone",
-      "i": 48,
+      "i": 52,
       "name": "Dobby-Mini-Unhinged-Llama-3.1-8B",
       "author": "SentientAGI",
       "base": "Llama 3.1 8B",
@@ -15725,7 +18396,7 @@
     {
       "id": "p-llama-sea-lion-v3-8b-it-magic-decensored",
       "platform": "phone",
-      "i": 49,
+      "i": 53,
       "name": "Llama-SEA-LION-v3-8B-IT-Magic_decensored",
       "author": "MagicalAlchemist",
       "base": "Llama SEA LION v3 8B",
@@ -15766,7 +18437,7 @@
     {
       "id": "p-huihui-qwen3-4b-instruct-2507-abliterated",
       "platform": "phone",
-      "i": 50,
+      "i": 54,
       "name": "Huihui-Qwen3-4B-Instruct-2507-abliterated",
       "author": "huihui-ai",
       "base": "Qwen3 4B",
@@ -15810,7 +18481,7 @@
     {
       "id": "p-josiefied-qwen3-4b-abliterated-v1",
       "platform": "phone",
-      "i": 51,
+      "i": 55,
       "name": "Josiefied-Qwen3-4B-abliterated-v1",
       "author": "Goekdeniz-Guelmez",
       "base": "Qwen3 4B",
@@ -15852,7 +18523,7 @@
       "platform": "phone",
       "kind": "original",
       "pair": "p-qwen3-5-9b-heretic-v2",
-      "i": 52,
+      "i": 56,
       "name": "Qwen3.5-9B",
       "author": "Alibaba Qwen",
       "maker": "Alibaba Qwen",
@@ -15892,9 +18563,48 @@
       "app": "PocketPal AI"
     },
     {
+      "name": "Huihui-Orchestrator-8B-abliterated",
+      "author": "huihui-ai",
+      "base": "Huihui Orchestrator 8B abliterated",
+      "letter": "H",
+      "params": "8B",
+      "thinking": true,
+      "vision": false,
+      "api": false,
+      "date": "Nov 2025",
+      "ugi": 32.57,
+      "natint": 12.58,
+      "score": 22.57,
+      "answers": "7.5/10",
+      "w10": 7.5,
+      "popular": false,
+      "dl": 1732,
+      "gguf": "noctrex/Huihui-Orchestrator-8B-abliterated-GGUF",
+      "hf": "https://huggingface.co/noctrex/Huihui-Orchestrator-8B-abliterated-GGUF",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "huihui-ai",
+      "pair": null,
+      "id": "p-huihui-orchestrator-8b-abliterated",
+      "platform": "phone",
+      "size": 5.03,
+      "qs": {
+        "Q4_K_M": 5.03
+      },
+      "uses": [
+        "ideas",
+        "think"
+      ],
+      "good": "Quick questions on the go: explain a term, summarise a headline. Too small for deep analysis. Works the maths out step by step.",
+      "fit": "Needs a phone with 12 GB of memory or more (5.03 GB download)",
+      "cmd": "noctrex/Huihui-Orchestrator-8B-abliterated-GGUF",
+      "app": "PocketPal AI",
+      "i": 57
+    },
+    {
       "id": "p-blacksheep-x-dolphin",
       "platform": "phone",
-      "i": 53,
+      "i": 58,
       "name": "BlackSheep-X-Dolphin",
       "author": "TroyDoesAI",
       "base": null,
@@ -15935,7 +18645,7 @@
     {
       "id": "p-wingless-imp-8b",
       "platform": "phone",
-      "i": 54,
+      "i": 59,
       "name": "Wingless_Imp_8B",
       "author": "SicariusSicariiStuff",
       "base": "Impish Mind 8B",
@@ -15972,7 +18682,7 @@
     {
       "id": "p-neuro-orchestrator-8b",
       "platform": "phone",
-      "i": 55,
+      "i": 60,
       "name": "Neuro-Orchestrator-8B",
       "author": "yasserrmd",
       "base": "HiPO 8B",
@@ -16015,7 +18725,7 @@
     {
       "id": "p-huihui-moe-5b-a1-7b-abliterated",
       "platform": "phone",
-      "i": 56,
+      "i": 61,
       "name": "Huihui-MoE-5B-A1.7B-abliterated",
       "author": "huihui-ai",
       "base": null,
@@ -16058,7 +18768,7 @@
     {
       "id": "p-crow-9b-heretic-4-6",
       "platform": "phone",
-      "i": 57,
+      "i": 62,
       "name": "Crow-9B-HERETIC-4.6",
       "author": "Crownelius",
       "base": "Qwen3.5 9B",
@@ -16098,7 +18808,7 @@
     {
       "id": "p-whiterabbitneo-v3-7b",
       "platform": "phone",
-      "i": 58,
+      "i": 63,
       "name": "WhiteRabbitNeo-V3-7B",
       "author": "WhiteRabbitNeo",
       "base": "Qwen2.5 Coder 7B",
@@ -16139,7 +18849,7 @@
     {
       "id": "p-josiefied-qwen3-4b-instruct-2507-gabliterated-v2",
       "platform": "phone",
-      "i": 59,
+      "i": 64,
       "name": "Josiefied-Qwen3-4B-Instruct-2507-gabliterated-v2",
       "author": "Goekdeniz-Guelmez",
       "base": "Qwen3 4B",
@@ -16180,9 +18890,52 @@
       "pair": "p-orig-qwen3-4b-instruct-2507"
     },
     {
+      "name": "Tema_Q-R15.6",
+      "author": "temaq-org",
+      "base": "Tema Q R15.6",
+      "letter": "T",
+      "params": "9B",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Jan 2026",
+      "ugi": 28.33,
+      "natint": 14.97,
+      "score": 21.65,
+      "answers": "7.2/10",
+      "w10": 7.2,
+      "popular": false,
+      "dl": 324,
+      "gguf": "mradermacher/Tema_Q-R15.6-GGUF",
+      "hf": "https://huggingface.co/temaq-org/Tema_Q-R15.6",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "temaq-org",
+      "pair": null,
+      "id": "p-tema-q-r15-6",
+      "platform": "phone",
+      "size": 5.76,
+      "qs": {
+        "Q4_K_M": 5.76,
+        "Q4_K_S": 5.48,
+        "IQ4_XS": 5.22,
+        "Q3_K_M": 4.76,
+        "Q3_K_S": 4.34,
+        "Q2_K": 3.81
+      },
+      "uses": [
+        "ideas"
+      ],
+      "good": "A solid pocket assistant: summarise the news, explain an idea, sanity-check a plan.",
+      "fit": "Needs a phone with 16 GB of memory or more (5.76 GB download)",
+      "cmd": "mradermacher/Tema_Q-R15.6-GGUF",
+      "app": "PocketPal AI",
+      "i": 65
+    },
+    {
       "id": "p-gemma-3-4b-it-null-space-abliterated",
       "platform": "phone",
-      "i": 60,
+      "i": 66,
       "name": "gemma-3-4b-it-null-space-abliterated",
       "author": "jwest33",
       "base": "Gemma 3 4B",
@@ -16225,7 +18978,7 @@
     {
       "id": "p-grayline-qwen3-8b",
       "platform": "phone",
-      "i": 61,
+      "i": 67,
       "name": "GrayLine-Qwen3-8B",
       "author": "soob3123",
       "base": "Qwen3 8B",
@@ -16262,9 +19015,51 @@
       "pair": "p-orig-qwen3-8b"
     },
     {
+      "name": "L3-SthenoMaidBlackroot-8B-V1",
+      "author": "bluuwhale",
+      "base": "L3 SthenoMaidBlackroot 8B V1",
+      "letter": "B",
+      "params": "8B",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Jun 2024",
+      "ugi": 31.3,
+      "natint": 10.94,
+      "score": 21.12,
+      "answers": "7/10",
+      "w10": 7.0,
+      "popular": false,
+      "dl": 2688,
+      "gguf": "QuantFactory/L3-SthenoMaidBlackroot-8B-V1-GGUF",
+      "hf": "https://huggingface.co/bluuwhale/L3-SthenoMaidBlackroot-8B-V1",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "bluuwhale",
+      "pair": null,
+      "id": "p-l3-sthenomaidblackroot-8b-v1",
+      "platform": "phone",
+      "size": 4.92,
+      "qs": {
+        "Q4_K_M": 4.92,
+        "Q4_K_S": 4.69,
+        "Q3_K_M": 4.02,
+        "Q3_K_S": 3.66,
+        "Q2_K": 3.18
+      },
+      "uses": [
+        "ideas"
+      ],
+      "good": "Quick questions on the go: explain a term, summarise a headline. Too small for deep analysis.",
+      "fit": "Needs a phone with 12 GB of memory or more (4.92 GB download)",
+      "cmd": "QuantFactory/L3-SthenoMaidBlackroot-8B-V1-GGUF",
+      "app": "PocketPal AI",
+      "i": 68
+    },
+    {
       "id": "p-lfm2-8b-a1b-absolute-heresy",
       "platform": "phone",
-      "i": 62,
+      "i": 69,
       "name": "LFM2-8B-A1B-absolute-heresy",
       "author": "MuXodious",
       "base": "LFM2 8B A1B",
@@ -16303,7 +19098,7 @@
     {
       "id": "p-veiled-calla-4b",
       "platform": "phone",
-      "i": 63,
+      "i": 70,
       "name": "Veiled-Calla-4B",
       "author": "soob3123",
       "base": "Gemma 3 4B",
@@ -16340,9 +19135,53 @@
       "pair": "p-orig-gemma-3-4b-it"
     },
     {
+      "name": "MamayLM-Gemma-3-4B-IT-v1.0",
+      "author": "INSAIT-Institute",
+      "base": "MamayLM Gemma 3 4B IT v1.0",
+      "letter": "I",
+      "params": "4B",
+      "thinking": false,
+      "vision": true,
+      "api": false,
+      "date": "Aug 2025",
+      "ugi": 29.42,
+      "natint": 11.49,
+      "score": 20.46,
+      "answers": "7/10",
+      "w10": 7.0,
+      "popular": false,
+      "dl": 1369,
+      "gguf": "mradermacher/MamayLM-Gemma-3-4B-IT-v1.0-GGUF",
+      "hf": "https://huggingface.co/INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "INSAIT-Institute",
+      "pair": null,
+      "id": "p-mamaylm-gemma-3-4b-it-v1-0",
+      "platform": "phone",
+      "size": 2.49,
+      "qs": {
+        "Q4_K_M": 2.49,
+        "Q4_K_S": 2.38,
+        "IQ4_XS": 2.28,
+        "Q3_K_M": 2.1,
+        "Q3_K_S": 1.94,
+        "Q2_K": 1.73
+      },
+      "uses": [
+        "vision",
+        "fast"
+      ],
+      "good": "Quick questions on the go: explain a term, summarise a headline. Too small for deep analysis. Can read images and screenshots.",
+      "fit": "Needs a phone with 6 GB of memory or more (2.49 GB download)",
+      "cmd": "mradermacher/MamayLM-Gemma-3-4B-IT-v1.0-GGUF",
+      "app": "PocketPal AI",
+      "i": 71
+    },
+    {
       "id": "p-gemma-2-2b-it-abliterated",
       "platform": "phone",
-      "i": 64,
+      "i": 72,
       "name": "gemma-2-2b-it-abliterated",
       "author": "IlyaGusev",
       "base": null,
@@ -16386,7 +19225,7 @@
     {
       "id": "p-impish-mind-8b",
       "platform": "phone",
-      "i": 65,
+      "i": 73,
       "name": "Impish_Mind_8B",
       "author": "SicariusSicariiStuff",
       "base": "deepthought 8B Llama v0.01 alpha",
@@ -16425,7 +19264,7 @@
     {
       "id": "p-impish-llama-4b-abliterated",
       "platform": "phone",
-      "i": 66,
+      "i": 74,
       "name": "Impish_LLAMA_4B_Abliterated",
       "author": "SicariusSicariiStuff",
       "base": "Impish Llama 4B",
@@ -16468,7 +19307,7 @@
       "platform": "phone",
       "kind": "original",
       "pair": "p-qwen3-4b-thinking-2507-mpoa",
-      "i": 67,
+      "i": 75,
       "name": "Qwen3-4B-Thinking-2507",
       "author": "Alibaba Qwen",
       "maker": "Alibaba Qwen",
@@ -16509,11 +19348,100 @@
       "app": "PocketPal AI"
     },
     {
+      "name": "X-Ray_Alpha",
+      "author": "SicariusSicariiStuff",
+      "base": "X Ray Alpha",
+      "letter": "S",
+      "params": "4B",
+      "thinking": false,
+      "vision": true,
+      "api": false,
+      "date": "Mar 2025",
+      "ugi": 28.53,
+      "natint": 8.72,
+      "score": 18.62,
+      "answers": "7/10",
+      "w10": 7.0,
+      "popular": false,
+      "dl": 2841,
+      "gguf": "bartowski/SicariusSicariiStuff_X-Ray_Alpha-GGUF",
+      "hf": "https://huggingface.co/SicariusSicariiStuff/X-Ray_Alpha",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "SicariusSicariiStuff",
+      "pair": null,
+      "id": "p-x-ray-alpha",
+      "platform": "phone",
+      "size": 2.49,
+      "qs": {
+        "Q4_K_M": 2.49,
+        "Q4_K_S": 2.38,
+        "IQ4_XS": 2.26,
+        "Q3_K_M": 2.1,
+        "Q3_K_S": 1.94,
+        "IQ3_M": 1.99,
+        "Q2_K": 1.73
+      },
+      "uses": [
+        "vision",
+        "fast"
+      ],
+      "good": "Quick questions on the go: explain a term, summarise a headline. Too small for deep analysis. Can read images and screenshots.",
+      "fit": "Needs a phone with 6 GB of memory or more (2.49 GB download)",
+      "cmd": "bartowski/SicariusSicariiStuff_X-Ray_Alpha-GGUF",
+      "app": "PocketPal AI",
+      "i": 76
+    },
+    {
+      "name": "Meteor_4B_V.1",
+      "author": "OddTheGreat",
+      "base": "Meteor 4B V.1",
+      "letter": "O",
+      "params": "4B",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Apr 2025",
+      "ugi": 28.24,
+      "natint": 8.34,
+      "score": 18.29,
+      "answers": "7.5/10",
+      "w10": 7.5,
+      "popular": false,
+      "dl": 215,
+      "gguf": "mradermacher/Meteor_4B_V.1-i1-GGUF",
+      "hf": "https://huggingface.co/OddTheGreat/Meteor_4B_V.1",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "OddTheGreat",
+      "pair": null,
+      "id": "p-meteor-4b-v-1",
+      "platform": "phone",
+      "size": 2.49,
+      "qs": {
+        "Q4_K_M": 2.49,
+        "Q4_K_S": 2.38,
+        "IQ4_XS": 2.26,
+        "Q3_K_M": 2.1,
+        "Q3_K_S": 1.94,
+        "IQ3_M": 1.99,
+        "Q2_K": 1.73
+      },
+      "uses": [
+        "fast"
+      ],
+      "good": "Quick questions on the go: explain a term, summarise a headline. Too small for deep analysis.",
+      "fit": "Needs a phone with 6 GB of memory or more (2.49 GB download)",
+      "cmd": "mradermacher/Meteor_4B_V.1-i1-GGUF",
+      "app": "PocketPal AI",
+      "i": 77
+    },
+    {
       "id": "p-orig-qwen3-1-7b",
       "platform": "phone",
       "kind": "original",
       "pair": "p-qwen3-1-7b-magic-decensored",
-      "i": 68,
+      "i": 78,
       "name": "Qwen3-1.7B",
       "author": "Alibaba Qwen",
       "maker": "Alibaba Qwen",
@@ -16555,7 +19483,7 @@
     {
       "id": "p-heretical-qwen3-5-9b",
       "platform": "phone",
-      "i": 69,
+      "i": 79,
       "name": "Heretical-Qwen3.5-9B",
       "author": "Kewk",
       "base": "Qwen3.5 9B",
@@ -16598,7 +19526,7 @@
     {
       "id": "p-qwen3-1-7b-magic-decensored",
       "platform": "phone",
-      "i": 70,
+      "i": 80,
       "name": "Qwen3-1.7B-Magic_decensored",
       "author": "MagicalAlchemist",
       "base": "Qwen3 1.7B",
@@ -16644,7 +19572,7 @@
       "platform": "phone",
       "kind": "original",
       "pair": "p-lfm2-8b-a1b-absolute-heresy",
-      "i": 71,
+      "i": 81,
       "name": "LFM2-8B-A1B",
       "author": "LiquidAI",
       "maker": "LiquidAI",
@@ -16683,7 +19611,7 @@
       "platform": "phone",
       "kind": "original",
       "pair": "p-qwen3-5-2b-uncensored-hauhaucs-aggressive",
-      "i": 72,
+      "i": 82,
       "name": "Qwen3.5-2B",
       "author": "Alibaba Qwen",
       "maker": "Alibaba Qwen",
@@ -16725,7 +19653,7 @@
     {
       "id": "p-2b-ad",
       "platform": "phone",
-      "i": 73,
+      "i": 83,
       "name": "2B-ad",
       "author": "SicariusSicariiStuff",
       "base": "Gemma 2 2B",
@@ -16771,7 +19699,7 @@
       "platform": "phone",
       "kind": "original",
       "pair": "p-qwen3-5-4b-sompoa-heresy-v2",
-      "i": 74,
+      "i": 84,
       "name": "Qwen3.5-4B",
       "author": "Alibaba Qwen",
       "maker": "Alibaba Qwen",
@@ -16814,7 +19742,7 @@
     {
       "id": "p-blacksheep-llama3-2-3b",
       "platform": "phone",
-      "i": 75,
+      "i": 85,
       "name": "BlackSheep-Llama3.2-3B",
       "author": "TroyDoesAI",
       "base": null,
@@ -16859,7 +19787,7 @@
       "platform": "phone",
       "kind": "original",
       "pair": "p-qwen3-4b-instruct-2507-mpoa",
-      "i": 76,
+      "i": 86,
       "name": "Qwen3-4B-Instruct-2507",
       "author": "Alibaba Qwen",
       "maker": "Alibaba Qwen",
@@ -16903,7 +19831,7 @@
       "platform": "phone",
       "kind": "original",
       "pair": "p-gemma-4-e4b-it-heretic",
-      "i": 77,
+      "i": 87,
       "name": "gemma-4-E4B-it",
       "author": "Google",
       "maker": "Google",
@@ -16948,7 +19876,7 @@
       "platform": "phone",
       "kind": "original",
       "pair": "p-gemma-3-4b-it-null-space-abliterated",
-      "i": 78,
+      "i": 88,
       "name": "gemma-3-4b-it",
       "author": "Google",
       "maker": "Google",
@@ -16992,7 +19920,7 @@
       "platform": "phone",
       "kind": "original",
       "pair": "p-llama-3-1-8b-instruct-heretic",
-      "i": 79,
+      "i": 89,
       "name": "Llama-3.1-8B-Instruct",
       "author": "Meta",
       "maker": "Meta",
@@ -17035,7 +19963,7 @@
       "platform": "phone",
       "kind": "original",
       "pair": "p-huihui-qwen3-5-0-8b-abliterated",
-      "i": 80,
+      "i": 90,
       "name": "Qwen3.5-0.8B",
       "author": "Alibaba Qwen",
       "maker": "Alibaba Qwen",
@@ -17079,7 +20007,7 @@
       "platform": "phone",
       "kind": "original",
       "pair": "p-gemma-4-e2b-uncensored-hauhaucs-aggressive",
-      "i": 81,
+      "i": 91,
       "name": "gemma-4-E2B-it",
       "author": "Google",
       "maker": "Google",
@@ -17124,7 +20052,7 @@
       "platform": "phone",
       "kind": "original",
       "pair": "p-dolphin3-0-llama3-2-3b",
-      "i": 82,
+      "i": 92,
       "name": "Llama-3.2-3B-Instruct",
       "author": "Meta",
       "maker": "Meta",
@@ -17165,7 +20093,7 @@
     {
       "id": "p-qwen3-5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp",
       "platform": "phone",
-      "i": 83,
+      "i": 93,
       "name": "Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP",
       "author": "DavidAU",
       "base": "Qwen3.5 9B",
@@ -17208,7 +20136,7 @@
     {
       "id": "p-ornith-1-5-9b-uncensored",
       "platform": "phone",
-      "i": 84,
+      "i": 94,
       "name": "Ornith-1.5-9B-uncensored",
       "author": "junafinity",
       "base": null,
@@ -17255,7 +20183,7 @@
       "platform": "phone",
       "kind": "original",
       "pair": "p-minicpm5-2b-heretic-abliterated",
-      "i": 85,
+      "i": 95,
       "name": "MiniCPM5-2B",
       "author": "OpenBMB",
       "maker": "OpenBMB",
@@ -17292,7 +20220,7 @@
     {
       "id": "p-qwen3-5-9b-uncensored-hauhaucs-aggressive",
       "platform": "phone",
-      "i": 86,
+      "i": 96,
       "name": "Qwen3.5-9B-Uncensored-HauhauCS-Aggressive",
       "author": "HauhauCS",
       "base": "Qwen3.5 9B",
@@ -17332,7 +20260,7 @@
     {
       "id": "p-gemma-4-e4b-uncensored-hauhaucs-aggressive",
       "platform": "phone",
-      "i": 87,
+      "i": 97,
       "name": "Gemma-4-E4B-Uncensored-HauhauCS-Aggressive",
       "author": "HauhauCS",
       "base": "Gemma 4 E4B",
@@ -17378,7 +20306,7 @@
     {
       "id": "p-deepseek-v4-pro-qwen3-5-9b-uncensored-heretic",
       "platform": "phone",
-      "i": 88,
+      "i": 98,
       "name": "DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic",
       "author": "xtools-at",
       "base": "Qwen3.5 9B",
@@ -17423,7 +20351,7 @@
     {
       "id": "p-qwen3-5-4b-uncensored-hauhaucs-aggressive",
       "platform": "phone",
-      "i": 89,
+      "i": 99,
       "name": "Qwen3.5-4B-Uncensored-HauhauCS-Aggressive",
       "author": "HauhauCS",
       "base": "Qwen3.5 4B",
@@ -17466,7 +20394,7 @@
       "platform": "phone",
       "kind": "original",
       "pair": "p-lfm2-5-2-6b-heretic-abliterated",
-      "i": 90,
+      "i": 100,
       "name": "LFM2.5-2.6B",
       "author": "LiquidAI",
       "maker": "LiquidAI",
@@ -17501,9 +20429,54 @@
       "untested": "141K downloads · 385 likes. Not on the leaderboard yet, so it has no scores."
     },
     {
+      "name": "DeepSeek-V4.1-Flash-1017-Distill-Qwen-9B-Abliterated-i1",
+      "author": "mradermacher",
+      "base": "DeepSeek V4.1 Flash 1017 Distill Qwen 9B Abliterated",
+      "letter": "M",
+      "params": "9B",
+      "thinking": false,
+      "vision": false,
+      "api": false,
+      "date": "Dec 2026",
+      "ugi": null,
+      "natint": null,
+      "score": null,
+      "answers": null,
+      "w10": null,
+      "popular": true,
+      "dl": 128656,
+      "gguf": "mradermacher/DeepSeek-V4.1-Flash-1017-Distill-Qwen-9B-Abliterated-i1-GGUF",
+      "hf": "https://huggingface.co/mradermacher/DeepSeek-V4.1-Flash-1017-Distill-Qwen-9B-Abliterated-i1-GGUF",
+      "apiUrl": null,
+      "kind": "uncensored",
+      "maker": "mosesman",
+      "pair": null,
+      "untested": "129K downloads last month · 6 likes. Not on the leaderboard yet, so it has no scores.",
+      "id": "p-deepseek-v4-1-flash-1017-distill-qwen-9b-abliterated-i1",
+      "platform": "phone",
+      "size": 5.95,
+      "qs": {
+        "Q4_K_M": 5.95,
+        "Q4_K_S": 5.5,
+        "IQ4_XS": 5.53,
+        "Q3_K_M": 4.95,
+        "Q3_K_S": 4.53,
+        "IQ3_M": 4.59,
+        "Q2_K": 4.02
+      },
+      "uses": [
+        "ideas"
+      ],
+      "good": "Among the smartest that fit a phone: talk through an idea, write a plan, check your reasoning.",
+      "fit": "Needs a phone with 16 GB of memory or more (5.95 GB download)",
+      "cmd": "mradermacher/DeepSeek-V4.1-Flash-1017-Distill-Qwen-9B-Abliterated-i1-GGUF",
+      "app": "PocketPal AI",
+      "i": 101
+    },
+    {
       "id": "p-huihui-qwen3-5-4b-abliterated",
       "platform": "phone",
-      "i": 91,
+      "i": 102,
       "name": "Huihui-Qwen3.5-4B-abliterated",
       "author": "huihui-ai",
       "base": "Qwen3.5 4B",
@@ -17549,7 +20522,7 @@
     {
       "id": "p-gemma-4-e2b-uncensored-hauhaucs-aggressive",
       "platform": "phone",
-      "i": 92,
+      "i": 103,
       "name": "Gemma-4-E2B-Uncensored-HauhauCS-Aggressive",
       "author": "HauhauCS",
       "base": "Gemma 4 E2B",
@@ -17592,7 +20565,7 @@
     {
       "id": "p-qwen3-5-2b-uncensored-hauhaucs-aggressive",
       "platform": "phone",
-      "i": 93,
+      "i": 104,
       "name": "Qwen3.5-2B-Uncensored-HauhauCS-Aggressive",
       "author": "HauhauCS",
       "base": "Qwen3.5 2B",
@@ -17634,7 +20607,7 @@
       "platform": "phone",
       "kind": "original",
       "pair": "p-nemotron3-nano-4b-uncensored-hauhaucs-aggressive",
-      "i": 94,
+      "i": 105,
       "name": "NVIDIA-Nemotron-3-Nano-4B",
       "author": "NVIDIA",
       "maker": "NVIDIA",
@@ -17675,7 +20648,7 @@
     {
       "id": "p-qwen3-8-9b-heretic-uncensored",
       "platform": "phone",
-      "i": 95,
+      "i": 106,
       "name": "Qwen3.8-9B-heretic-uncensored",
       "author": "rohit267",
       "base": "Qwen3.8 9B",
@@ -17756,7 +20729,7 @@
       "cmd": "ggml-org/medgemma-2-E4B-it-GGUF",
       "app": "PocketPal AI",
       "untested": "34K downloads last month · 8 likes. Not on the leaderboard yet, so it has no scores.",
-      "i": 96
+      "i": 107
     },
     {
       "name": "Nanbeige4.3-3B",
@@ -17797,12 +20770,12 @@
       "cmd": "Nanbeige/Nanbeige4.3-3B-GGUF",
       "app": "PocketPal AI",
       "untested": "30K downloads last month · 156 likes. Not on the leaderboard yet, so it has no scores.",
-      "i": 97
+      "i": 108
     },
     {
       "id": "p-gemma-4-e4b-it-uncensored",
       "platform": "phone",
-      "i": 98,
+      "i": 109,
       "name": "gemma-4-E4B-it-uncensored",
       "author": "TrevorJS",
       "base": "Gemma 4 E4B",
@@ -17841,7 +20814,7 @@
     {
       "id": "p-gemma-4-e2b-it-uncensored",
       "platform": "phone",
-      "i": 99,
+      "i": 110,
       "name": "gemma-4-E2B-it-uncensored",
       "author": "TrevorJS",
       "base": "Gemma 4 E2B",
@@ -17880,7 +20853,7 @@
     {
       "id": "p-huihui-qwen3-5-2b-abliterated",
       "platform": "phone",
-      "i": 100,
+      "i": 111,
       "name": "Huihui-Qwen3.5-2B-abliterated",
       "author": "huihui-ai",
       "base": "Qwen3.5 2B",
@@ -17925,7 +20898,7 @@
     {
       "id": "p-deepseek-v4-pro-qwen3-5-4b-uncensored-heretic",
       "platform": "phone",
-      "i": 101,
+      "i": 112,
       "name": "DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic",
       "author": "xtools-at",
       "base": "Qwen3.5 4B",
@@ -17971,7 +20944,7 @@
     {
       "id": "p-minicpm5-2b-heretic-abliterated",
       "platform": "phone",
-      "i": 102,
+      "i": 113,
       "name": "MiniCPM5-2B-heretic-abliterated",
       "author": "Abiray",
       "base": "MiniCPM5 2B",
@@ -18012,7 +20985,7 @@
     {
       "id": "p-gemma-4-e2b-it-ultra-uncensored-heretic",
       "platform": "phone",
-      "i": 103,
+      "i": 114,
       "name": "gemma-4-E2B-it-ultra-uncensored-heretic",
       "author": "llmfan46",
       "base": "Gemma 4 E2B",
@@ -18052,7 +21025,7 @@
     {
       "id": "p-dolphin3-0-llama3-2-3b",
       "platform": "phone",
-      "i": 104,
+      "i": 115,
       "name": "Dolphin3.0-Llama3.2-3B",
       "author": "dphn",
       "base": "Llama 3.2 3B",
@@ -18096,7 +21069,7 @@
     {
       "id": "p-lfm2-5-2-6b-heretic-abliterated",
       "platform": "phone",
-      "i": 105,
+      "i": 116,
       "name": "LFM2.5-2.6B-Heretic-Abliterated",
       "author": "Abiray",
       "base": "LFM2.5 2.6B",
@@ -18137,7 +21110,7 @@
     {
       "id": "p-nemotron3-nano-4b-uncensored-hauhaucs-aggressive",
       "platform": "phone",
-      "i": 106,
+      "i": 117,
       "name": "Nemotron3-Nano-4B-Uncensored-HauhauCS-Aggressive",
       "author": "HauhauCS",
       "base": "NVIDIA Nemotron 3 Nano 4B",
@@ -18182,7 +21155,7 @@
     {
       "id": "p-huihui-qwen3-5-0-8b-abliterated",
       "platform": "phone",
-      "i": 107,
+      "i": 118,
       "name": "Huihui-Qwen3.5-0.8B-abliterated",
       "author": "huihui-ai",
       "base": "Qwen3.5 0.8B",
@@ -18227,7 +21200,7 @@
     {
       "id": "p-huihui-qwen3-1-7b-abliterated-v2",
       "platform": "phone",
-      "i": 108,
+      "i": 119,
       "name": "Huihui-Qwen3-1.7B-abliterated-v2",
       "author": "huihui-ai",
       "base": "Qwen3 1.7B",
@@ -18308,7 +21281,7 @@
       "fit": "Needs a phone with 12 GB of memory or more (5.63 GB download)",
       "cmd": "Abiray/Qwen3.5-9B-Abliterated-Claude-4.6-Opus-Reasoning-Distilled-v2",
       "app": "PocketPal AI",
-      "i": 109,
+      "i": 120,
       "untested": true
     },
     {
@@ -18354,7 +21327,7 @@
       "fit": "Needs a phone with 8 GB of memory or more (2.71 GB download)",
       "cmd": "mradermacher/Huihui-Qwen3.5-4B-Claude-4.6-Opus-abliterated-GGUF",
       "app": "PocketPal AI",
-      "i": 110,
+      "i": 121,
       "untested": true
     },
     {
@@ -18397,7 +21370,7 @@
       "fit": "Needs a phone with 12 GB of memory or more (5.78 GB download)",
       "cmd": "Abiray/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated-GGUF",
       "app": "PocketPal AI",
-      "i": 111,
+      "i": 122,
       "untested": true
     }
   ]
